@@ -139,7 +139,8 @@ window):
     [Map-a-Planet](http://www.mapaplanet.com){.external} site to view
     these products.
 
-![Mars Hemisphere Mosaic](attachments/download/1092/Mars_hemi.gif)
+![](https://github.com/robotprogrammer22/testWiki/blob/master/attachments/download/1092/Mars_hemi.gif)
+![Mars Hemisphere Mosaic](testWiki/blob/master/attachments/download/1092/Mars_hemi.gif)
 
 > This famous mosaic of the Valles Marineris hemisphere of Mars was
 > created using ISIS3. The mosaic is composed of 102 Viking Orbiter
@@ -266,7 +267,7 @@ Center](https://isis.astrogeology.usgs.gov/fixit/projects/isis){.external}
 is the place to go! The ISIS Support Center provides access to help on
 ISIS3.
 
-[![IsisSupport.png](attachments/thumbnail/1091/300.png)](attachments/download/1091/IsisSupport.png "IsisSupport.png"){.thumbnail}
+[![IsisSupport.png](https://github.com/robotprogrammer22/testWiki/blob/master/attachments/thumbnail/1091/300.png)](attachments/download/1091/IsisSupport.png "IsisSupport.png"){.thumbnail}
 
 Here, you can search for questions, tickets and bug reports from other
 ISIS3 users and the ISIS Support Team \-- a post about your subject may
@@ -304,7 +305,7 @@ non-interactive programs because their interfaces are all similar.
 Interactive programs are somewhat unique, so they each have their own
 documentation.
 
-[![QviewTwoCubes.png](attachments/thumbnail/1090/300.png)](attachments/download/1090/QviewTwoCubes.png "QviewTwoCubes.png"){.thumbnail}
+[![QviewTwoCubes.png](https://github.com/robotprogrammer22/testWiki/blob/master/attachments/thumbnail/1090/300.png)](attachments/download/1090/QviewTwoCubes.png "QviewTwoCubes.png"){.thumbnail}
 
 > **qview** , ISIS3\'s image display application, is an interactive
 > application\]\]
@@ -479,13 +480,13 @@ parameters set according to what was on the command line:
 
     lowpass from=f431a63.cub to=f431a63_lpf3x3.cub lines=3 samples=3 -gui
 
-[![LowpassScreenShot1.png](attachments/thumbnail/1089/300.png)](attachments/download/1089/LowpassScreenShot1.png "LowpassScreenShot1.png"){.thumbnail}
+[![LowpassScreenShot1.png](https://github.com/robotprogrammer22/testWiki/blob/master/attachments/thumbnail/1089/300.png)](attachments/download/1089/LowpassScreenShot1.png "LowpassScreenShot1.png"){.thumbnail}
 
 > **lowpass, regular graphical mode**\
 > when run with no parameters, lowpass opens in graphical mode to let
 > you fill in the parameters
 
-[![LowpassScreenShot2.png](attachments/thumbnail/1088/300.png)](attachments/download/1088/LowpassScreenShot2.png "LowpassScreenShot2.png"){.thumbnail}
+[![LowpassScreenShot2.png](https://github.com/robotprogrammer22/testWiki/blob/master/attachments/thumbnail/1088/300.png)](attachments/download/1088/LowpassScreenShot2.png "LowpassScreenShot2.png"){.thumbnail}
 
 > **lowpass, forced into graphical mode with -gui**\
 > here, lowpass was run with parameters, but by using the -gui flag,
@@ -511,7 +512,7 @@ running, an application that encounters an error will show the error
 message on the terminal window and then exit. It is then up to you to
 correct the error and try again.
 
-[![LowpassScreenShot3.png](attachments/thumbnail/1087/300.png)](attachments/download/1087/LowpassScreenShot3.png "LowpassScreenShot3.png"){.thumbnail}
+[![LowpassScreenShot3.png](https://github.com/robotprogrammer22/testWiki/blob/master/attachments/thumbnail/1087/300.png)](attachments/download/1087/LowpassScreenShot3.png "LowpassScreenShot3.png"){.thumbnail}
 
 > **lowpass running in text mode**\
 > We ran the **lowpass** application, passing all the parameters along
@@ -560,13 +561,13 @@ learn how to open an image in **qview** .
 
 Each band can be selected to view as follows:
 
-![Black and White](attachments/download/1086/Qview_vims_singleband.png)
+![Black and White](https://github.com/robotprogrammer22/testWiki/blob/master/attachments/download/1086/Qview_vims_singleband.png)
 
 []{#Display-a-Red-Green-Blue-Color-Composite}
 
 #### Display a Red, Green, Blue Color Composite [¶](#Display-a-Red-Green-Blue-Color-Composite){.wiki-anchor}
 
-![Color Composite](attachments/download/1085/Qview_vims_bandrgb.png)
+![Color Composite](https://github.com/robotprogrammer22/testWiki/blob/master/attachments/download/1085/Qview_vims_bandrgb.png)
 
 []{#Bonus}
 
