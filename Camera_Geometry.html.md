@@ -311,12 +311,12 @@ The Example ISS Wide-Angle Camera image of Enceladus and the output of
 
 ![Cassini ISS WA-camera
 Enceladus](attachments/download/847/Iss_WAC_enceladus_sm2.png)
-[![Iss\_WAC\_ema\_figure.png](attachments/thumbnail/877/300.png)](/fixit/attachments/877 "Phocube-Emission Angle Band)"){.thumbnail}
-[![Iss\_WAC\_inc\_figure.png](attachments/thumbnail/878/300.png)](/fixit/attachments/878 "Phocube Incidence Angle Band)"){.thumbnail}
+[![Iss\_WAC\_ema\_figure.png](attachments/thumbnail/877/300.png)](attachments/download/877/Iss_WAC_ema_figure.png "Phocube-Emission Angle Band)"){.thumbnail}
+[![Iss\_WAC\_inc\_figure.png](attachments/thumbnail/878/300.png)](attachments/download/878/Iss_WAC_inc_figure.png "Phocube Incidence Angle Band)"){.thumbnail}
 
-[![Iss\_WAC\_phase\_figure.png](attachments/thumbnail/879/300.png)](/fixit/attachments/879 "Phocube-Phase Angle Band)"){.thumbnail}
-[![Iss\_WAC\_lat\_figure.png](attachments/thumbnail/880/300.png)](/fixit/attachments/880 "Phocube-Latitude Band"){.thumbnail}
-[![Iss\_WAC\_lon\_figure.png](attachments/thumbnail/881/300.png)](/fixit/attachments/881 "Phocube-Longitude Band)"){.thumbnail}
+[![Iss\_WAC\_phase\_figure.png](attachments/thumbnail/879/300.png)](attachments/download/879/Iss_WAC_phase_figure.png "Phocube-Phase Angle Band)"){.thumbnail}
+[![Iss\_WAC\_lat\_figure.png](attachments/thumbnail/880/300.png)](attachments/download/880/Iss_WAC_lat_figure.png "Phocube-Latitude Band"){.thumbnail}
+[![Iss\_WAC\_lon\_figure.png](attachments/thumbnail/881/300.png)](attachments/download/881/Iss_WAC_lon_figure.png "Phocube-Longitude Band)"){.thumbnail}
 :::
 
 ::: {.attachments}
