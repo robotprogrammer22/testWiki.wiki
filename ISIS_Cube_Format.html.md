@@ -104,7 +104,7 @@ band dimension represents spectral information. See the table below for
 examples of the line, sample, and band dimensions of a few data sets
 from planetary missions.
 
-[![Cube.png](attachments/thumbnail/1098.png)](/fixit/attachments/1098 "Dimensions of an ISIS3 Cube"){.thumbnail}
+[![Cube.png](attachments/thumbnail/1098.png)](attachments/download/1098/Cube.png "Dimensions of an ISIS3 Cube"){.thumbnail}
 
 > Illustration of an ISIS3 image cube, showing the three dimensions of
 > an ISIS3 image: width (samples), height (lines), and depth (bands)
