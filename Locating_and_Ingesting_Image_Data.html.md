@@ -374,10 +374,10 @@ It is very important the *correct number of lines and samples is
 provided* to the application \-- incorrect values will result in a
 garbled output image.
 
-  [![incorrect.png](attachments/thumbnail/901.png)](/fixit/attachments/901 "Raw2isis"){.thumbnail}
+  [![incorrect.png](attachments/thumbnail/901.png)](attachments/download/901/incorrect.png "Raw2isis"){.thumbnail}
   -------------------------------------------------------------------------------------------------------------------------------------------
   Incorrect use of **raw2isis** to import an image from raw format. We provided 1203 instead of 1204 for samples parameter
-  [![correct.png](attachments/thumbnail/902.png)](/fixit/attachments/902 "Raw2isis"){.thumbnail}
+  [![correct.png](attachments/thumbnail/902.png)](attachments/download/902/correct.png "Raw2isis"){.thumbnail}
   Correct use of **raw2isis** to import an image from raw format. This time, we provided the correct value (1204) for the samples parameter
 
 You must also know if the incoming raw file has a header and what the
