@@ -33,7 +33,7 @@
 * [Mars Global Surveyor (MGS)](https://github.com/robotprogrammer22/testWiki/wiki/Mars_Global_Surveyor_Mission)
 	* [MOC (Mars Orbiter Camera)](https://github.com/robotprogrammer22/testWiki/wiki/Working_with_Mars_Orbiter_Camera_Data)
 * [Mars Viking Orbiter Mission](https://github.com/robotprogrammer22/testWiki/wiki/Viking_Orbiter_Mission)
-	* [Narrow and Wide Angle Camera](https://github.com/robotprogrammer22/testWiki/wiki/Working_with_Mars_Viking_Orbiter_Camera_Data)
+	* [Narrow and Wide Angle Camera](https://github.com/robotprogrammer22/testWiki/wiki/Working_with_Mars_Viking_Orbiter_Data)
 * [Cassini-Huygens Mision](https://github.com/robotprogrammer22/testWiki/wiki/CSS)
 	* [ISS (Imaging Science SubSystem)](https://github.com/robotprogrammer22/testWiki/wiki/Working_with_Cassini_ISS_Data)
 	* [RADAR - Imaging, Altimeter, Scatterometer, Radiometer](https://github.com/robotprogrammer22/testWiki/wiki/Working_with_Cassini_RADAR)
