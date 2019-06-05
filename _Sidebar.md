@@ -6,13 +6,13 @@
 * [Introduction to ISIS](https://github.com/robotprogrammer22/testWiki/wiki/Introduction_to_ISIS)
 * [Locating and Ingesting Image Data](https://github.com/robotprogrammer22/testWiki/wiki/Locating_and_Ingesting_Image_Data)
 * [ISIS Cube Format](https://robotprogrammer22.github.io/testWiki/ISIS_Cube_Format.html)
-* [Understanding Bit Types] (https://github.com/robotprogrammer22/testWiki/wiki/Understanding_Bit_Types)
-* [Core Base and Multiplier] (https://robotprogrammer22.github.io/testWiki/Core_Base_and_Multiplier.html)
-* [Special Pixels] (https://robotprogrammer22.github.io/testWiki/Special_Pixels.html)
+* [Understanding Bit Types](https://github.com/robotprogrammer22/testWiki/wiki/Understanding_Bit_Types)
+* [Core Base and Multiplier](https://robotprogrammer22.github.io/testWiki/Core_Base_and_Multiplier.html)
+* [Special Pixels](https://robotprogrammer22.github.io/testWiki/Special_Pixels.html)
 
 ### General Image Processing
-* [The Power of Spatial Filters] (https://robotprogrammer22.github.io/testWiki/The_Power_of_Spatial_Filters.html)
-* [Removing Striping Noise from Image Data] (https://robotprogrammer22.github.io/testWiki/Removing_Striping_Noise_from_Image_Data.html)
+* [The Power of Spatial Filters](https://robotprogrammer22.github.io/testWiki/The_Power_of_Spatial_Filters.html)
+* [Removing Striping Noise from Image Data](https://robotprogrammer22.github.io/testWiki/Removing_Striping_Noise_from_Image_Data.html)
 * [GeneralUtility-fx](https://github.com/robotprogrammer22/testWiki/wiki/General_Utility)
 
 ### Cartography
@@ -38,7 +38,7 @@
 	* [ISS (Imaging Science SubSystem)](https://github.com/robotprogrammer22/testWiki/wiki/Working_with_Cassini_ISS_Data)
 	* [RADAR - Imaging, Altimeter, Scatterometer, Radiometer](https://github.com/robotprogrammer22/testWiki/wiki/Working_with_Cassini_RADAR)
 	* [VIMS (Visual and Infrared Mapping Spectrometer)](https://github.com/robotprogrammer22/testWiki/wiki/Working_with_Cassini_VIMS)
-* [Working with Lunar Reconnaissance Orbiter (LRO)]
+* Working with Lunar Reconnaissance Orbiter (LRO)
 	* [MiniRF - Miniature Radio Frequency instrument](https://github.com/robotprogrammer22/testWiki/wiki/Working_with_Lunar_Reconnaissance_Orbiter_MiniRF_Data)
 	
 ### Programming in ISIS3
@@ -47,4 +47,4 @@
 
 ### Demonstration Material
 * [Demonstrations of ISIS3 Interactive Tools](https://github.com/robotprogrammer22/testWiki/wiki/ISIS_Demo)
-* [Example ISIS Demos] (https://robotprogrammer22.github.io/testWiki/Example_ISIS_Demos.html)
+* [Example ISIS Demos](https://robotprogrammer22.github.io/testWiki/Example_ISIS_Demos.html)
