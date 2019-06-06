@@ -228,8 +228,7 @@ Notes
 ## Demonstration Material [¶](#Demonstration-Material)
 
   - [Demonstrations of ISIS3 Interactive Tools](ISIS_Demo)
-  - [Example ISIS
-    Demos](https://robotprogrammer22.github.io/testWiki/Example_ISIS_Demos.html)
+  - [Example ISIS Demos](Example_ISIS_Demos)
 
 </div>
 
