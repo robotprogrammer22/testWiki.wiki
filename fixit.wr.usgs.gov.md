@@ -1,62 +1,4 @@
-<div id="wrapper">
-
-<div class="flyout-menu js-flyout-menu">
-
-<div class="flyout-menu__search">
-
-⚲
-
-</div>
-
-### General
-
-<span class="js-general-menu"> </span>
-<span class="js-sidebar flyout-menu__sidebar"> </span>
-
-### Profile
-
-<span class="js-profile-menu"> </span>
-
-</div>
-
-<div id="wrapper2">
-
-<div id="wrapper3">
-
-<div id="top-menu">
-
-<div id="account">
-
-  - [Sign in](login)
-  - [Standard Sign In](login_without_cas)
-
-</div>
-
-  - [Home]()
-  - [Projects](projects)
-  - [Help](https://www.redmine.org/guide)
-
-</div>
-
-<div id="header">
-
-[](#)
-
-<div id="quick-search">
-
-[Search](search) :
-
-</div>
-
-# Astrogeology Support and Issue Tracking
-
-</div>
-
 <div id="main" class="nosidebar">
-
-<div id="sidebar">
-
-</div>
 
 <div id="content">
 
@@ -110,37 +52,6 @@ ISIS3.5.2](news/35)
 </div>
 
 <div style="clear:both;">
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="ajax-indicator" style="display:none;">
-
-<span> Loading... </span>
-
-</div>
-
-<div id="ajax-modal" style="display:none;">
-
-</div>
-
-<div id="footer">
-
-<div class="bgl">
-
-<div class="bgr">
-
-Powered by [Redmine](https://www.redmine.org/) © 2006-2016 Jean-Philippe
-Lang
-
-</div>
-
-</div>
 
 </div>
 

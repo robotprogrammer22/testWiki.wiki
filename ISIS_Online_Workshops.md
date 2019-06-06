@@ -1,22 +1,10 @@
 <div id="main">
 
-<div id="sidebar">
-
-### Wiki
-
-  - [Start page](projects/isis/wiki)
-  - [Index by title](projects/isis/wiki/index)
-  - [Index by date](projects/isis/wiki/date_index)
-
-</div>
-
 <div id="content">
 
 <div class="contextual">
 
 </div>
-
-[Wiki](projects/isis/wiki/Wiki) »
 
 <div class="wiki wiki-page">
 
