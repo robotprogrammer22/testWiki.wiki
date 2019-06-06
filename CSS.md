@@ -10,7 +10,7 @@
 
 <span id="Cassini"></span>
 
-# Cassini- [¶](#Cassini-)
+# Cassini [¶](#Cassini-)
 
 -----
 
@@ -24,7 +24,7 @@ data processing of these data so that you can create your own
 high-quality research data products. To get started, click on the
 science instrument name below.
 
-  - [Cassini-](#Cassini-)
+  - [Cassini](#Cassini-)
       - [Brief Mission Summary](#Brief-Mission-Summary-)
       - [Science Goals of the Mission](#Science-Goals-of-the-Mission-)
       - [Science Instruments](#Science-Instruments-)
@@ -34,7 +34,7 @@ science instrument name below.
             Instrument](#Cassini-Mission-and-Instrument-)
           - [Imaging Science Subsystem
             (ISS)](#Imaging-Science-Subsystem-ISS-)
-          - [RADAR-](#RADAR-)
+          - [RADAR](#RADAR-)
           - [Visual and Infrared Mapping Spectrometer
             (VIMS)](#Visual-and-Infrared-Mapping-Spectrometer-VIMS-)
           - [Planetary Data System (PDS) Information and Data Search
@@ -141,7 +141,7 @@ Jet Propulsion Laboratory. Cassini's principal objectives are:
 
 <span id="RADAR"></span>
 
-### RADAR- [¶](#RADAR-)
+### RADAR [¶](#RADAR-)
 
   - [Instrument](https://saturn.jpl.nasa.gov/radio-detection-and-ranging/)
   - [Online data
