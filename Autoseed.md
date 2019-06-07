@@ -55,7 +55,7 @@ Documentation](http://isis.astrogeology.usgs.gov/Application/presentation/Tabbed
               - [Step 2](#Step-2-)
               - [Step 3](#Step-3-)
               - [Step 4](#Step-4-)
-      - [What is seedgrid?](#What-is-seedgrid-)
+      - [What is seedgrid?](#What-is-seedgrid--)
           - [Example of running seedgrid as a command
             line:](#Exle-of-running-seedgrid-as-a-command-line-)
 
