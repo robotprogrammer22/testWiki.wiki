@@ -10,25 +10,25 @@
 
 <span id="VIMS"></span>
 
-# VIMS [¶](#VIMS)
+# VIMS [¶](#VIMS-)
 
 -----
 
-  - [VIMS](#VIMS)
+  - [VIMS](#VIMS-)
       - [Cassini VIMS (Visible and Infrared Mapping
-        System)](#Cassini-VIMS-Visible-and-Infrared-Mapping-System)
-          - [Instrument Overview](#Instrument-Overview)
-          - [Technical Details](#Technical-Details)
+        System)](#Cassini-VIMS-Visible-and-Infrared-Mapping-System-)
+          - [Instrument Overview](#Instrument-Overview-)
+          - [Technical Details](#Technical-Details-)
           - [References & Related
-            Resources](#References-amp-Related-Resources)
+            Resources](#References--Related-Resources-)
 
 <span id="Cassini-VIMS-Visible-and-Infrared-Mapping-System"></span>
 
-## Cassini VIMS (Visible and Infrared Mapping System) [¶](#Cassini-VIMS-Visible-and-Infrared-Mapping-System)
+## Cassini VIMS (Visible and Infrared Mapping System) [¶](#Cassini-VIMS-Visible-and-Infrared-Mapping-System-)
 
 <span id="Instrument-Overview"></span>
 
-### Instrument Overview [¶](#Instrument-Overview)
+### Instrument Overview [¶](#Instrument-Overview-)
 
 VIMS (also known as the Visible and Infrared Mapping System) maps the
 color properties of the atmospheres of Saturn and Titan, the surfaces of
@@ -39,7 +39,7 @@ See: [The Cassini Mission](CSS)
 
 <span id="Technical-Details"></span>
 
-### Technical Details [¶](#Technical-Details)
+### Technical Details [¶](#Technical-Details-)
 
 VIMS consists of two camera instruments, a "pushbroom" mapping
 spectrometer that studies visible light (VIMS-VIS) and a "whiskbroom"
@@ -58,7 +58,7 @@ of ISS.
 
 <span id="References-amp-Related-Resources"></span>
 
-### References & Related Resources [¶](#References-amp-Related-Resources)
+### References & Related Resources [¶](#References--Related-Resources-)
 
   - [VIMS](CSS)
 

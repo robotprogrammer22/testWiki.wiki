@@ -10,7 +10,7 @@
 
 <span id="LatitudeLongitude-Location"></span>
 
-# Latitude/Longitude Location [¶](#LatitudeLongitude-Location)
+# Latitude/Longitude Location [¶](#LatitudeLongitude-Location-)
 
 ![](attachments/download/1080/711px-RangeLocation.png)
 

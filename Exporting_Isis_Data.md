@@ -10,7 +10,7 @@
 
 <span id="Exporting-ISIS-Data"></span>
 
-# Exporting ISIS Data [¶](#Exporting-ISIS-Data)
+# Exporting ISIS Data [¶](#Exporting-ISIS-Data-)
 
 -----
 
@@ -23,7 +23,7 @@ your cube to a file type appropriate to your needs.
 
 <span id="General-Purpose-Desktop-Applications-and-Web"></span>
 
-### General Purpose: Desktop Applications and Web [¶](#General-Purpose-Desktop-Applications-and-Web)
+### General Purpose: Desktop Applications and Web [¶](#General-Purpose-Desktop-Applications-and-Web-)
 
 [**isis2std**](http://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/isis2std/isis2std.html)
 (ISIS to Standard formats) exports your cubes to a wide variety of
@@ -35,7 +35,7 @@ desktop), **isis2std** will handle it.
 
 <span id="But-Theres-More-GIS-and-Image-Analysis-Applications"></span>
 
-### But There's More\! GIS and Image Analysis Applications [¶](#But-Theres-More-GIS-and-Image-Analysis-Applications)
+### But There's More\! GIS and Image Analysis Applications [¶](#But-Theres-More-GIS-and-Image-Analysis-Applications-)
 
 But the icing on the cake is that **isis2std** also exports the
 necessary files for taking your image into GIS\! If your cube has
@@ -49,7 +49,7 @@ geographic software applications even have support for planetary data.
 
 <span id="Astronomy-Anyone"></span>
 
-### Astronomy Anyone? [¶](#Astronomy-Anyone)
+### Astronomy Anyone? [¶](#Astronomy-Anyone-)
 
 [**isis2fits**](http://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/isis2fits/isis2fits.html)
 (ISIS to FITS format) exports your cubes to Flexible Image Transport
@@ -63,7 +63,7 @@ astronomy software comes in quite useful for this type of work.
 
 <span id="Just-the-Data-Maam"></span>
 
-### Just the Data, Ma'am [¶](#Just-the-Data-Maam)
+### Just the Data, Ma'am [¶](#Just-the-Data-Maam-)
 
 [**isis2raw**](http://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/isis2raw/isis2raw.html)
 (ISIS to Raw format) exports an individual band in your cube to raw
@@ -77,7 +77,7 @@ parameters you used to export your cube.
 
 <span id="Related-ISIS-Applications"></span>
 
-### Related ISIS Applications [¶](#Related-ISIS-Applications)
+### Related ISIS Applications [¶](#Related-ISIS-Applications-)
 
 See the following ISIS documentation for information about the
 applications you will need to use to perform this procedure:

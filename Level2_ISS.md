@@ -10,33 +10,33 @@
 
 <span id="Level-2-ISS"></span>
 
-# Level 2 ISS [¶](#Level-2-ISS)
+# Level 2 ISS [¶](#Level-2-ISS-)
 
 -----
 
-  - [Level 2 ISS](#Level-2-ISS)
-      - [Level 2 Processing Geometry](#Level-2-Processing-Geometry)
-      - [Introduction](#Introduction)
-      - [ISIS3 Requirements](#ISIS3-Requirements)
-      - [Supported Map Projections](#Supported-Map-Projections)
-      - [Defining an Output Map](#Defining-an-Output-Map)
-          - [ISIS3 Defaults](#ISIS3-Defaults)
+  - [Level 2 ISS](#Level-2-ISS-)
+      - [Level 2 Processing Geometry](#Level-2-Processing-Geometry-)
+      - [Introduction](#Introduction-)
+      - [ISIS3 Requirements](#ISIS3-Requirements-)
+      - [Supported Map Projections](#Supported-Map-Projections-)
+      - [Defining an Output Map](#Defining-an-Output-Map-)
+          - [ISIS3 Defaults](#ISIS3-Defaults-)
           - [When to Generate A Custom Defined Map
-            Template](#When-to-Generate-A-Custom-Defined-Map-Template)
-              - [The Custom Map Template](#The-Custom-Map-Template)
-      - [Camera Distortion Correction](#Camera-Distortion-Correction)
-      - [Projecting the Image](#Projecting-the-Image)
-          - [Related ISIS Applications](#Related-ISIS-Applications)
+            Template](#When-to-Generate-A-Custom-Defined-Map-Template-)
+              - [The Custom Map Template](#The-Custom-Map-Template-)
+      - [Camera Distortion Correction](#Camera-Distortion-Correction-)
+      - [Projecting the Image](#Projecting-the-Image-)
+          - [Related ISIS Applications](#Related-ISIS-Applications-)
 
 <span id="Level-2-Processing-Geometry"></span>
 
-## Level 2 Processing Geometry [¶](#Level-2-Processing-Geometry)
+## Level 2 Processing Geometry [¶](#Level-2-Processing-Geometry-)
 
 -----
 
 <span id="Introduction"></span>
 
-## Introduction [¶](#Introduction)
+## Introduction [¶](#Introduction-)
 
 -----
 
@@ -54,7 +54,7 @@ The main application to project an image is
 
 <span id="ISIS3-Requirements"></span>
 
-## ISIS3 Requirements [¶](#ISIS3-Requirements)
+## ISIS3 Requirements [¶](#ISIS3-Requirements-)
 
 -----
 
@@ -68,7 +68,7 @@ The main application to project an image is
 
 <span id="Supported-Map-Projections"></span>
 
-## Supported Map Projections [¶](#Supported-Map-Projections)
+## Supported Map Projections [¶](#Supported-Map-Projections-)
 
 -----
 
@@ -79,13 +79,13 @@ The main application to project an image is
 
 <span id="Defining-an-Output-Map"></span>
 
-## Defining an Output Map [¶](#Defining-an-Output-Map)
+## Defining an Output Map [¶](#Defining-an-Output-Map-)
 
 -----
 
 <span id="ISIS3-Defaults"></span>
 
-### ISIS3 Defaults [¶](#ISIS3-Defaults)
+### ISIS3 Defaults [¶](#ISIS3-Defaults-)
 
 ISIS3 supplies 'basic' map templates that set the ProjectionName
 parameter to a supported map projection.
@@ -102,7 +102,7 @@ parameter to a supported map projection.
 
 <span id="When-to-Generate-A-Custom-Defined-Map-Template"></span>
 
-### When to Generate A Custom Defined Map Template [¶](#When-to-Generate-A-Custom-Defined-Map-Template)
+### When to Generate A Custom Defined Map Template [¶](#When-to-Generate-A-Custom-Defined-Map-Template-)
 
   - The viewing geometry of an image(s) are important details to
     consider when defining an output map projection.
@@ -119,7 +119,7 @@ parameter to a supported map projection.
 
 <span id="The-Custom-Map-Template"></span>
 
-#### The Custom Map Template [¶](#The-Custom-Map-Template)
+#### The Custom Map Template [¶](#The-Custom-Map-Template-)
 
 In order to project an image to a specific map projection, you'll need
 to set up a list of parameters based on the projection you wish to use.
@@ -155,7 +155,7 @@ projection of an image of Mars to the sinusoidal projection:
 
 <span id="Camera-Distortion-Correction"></span>
 
-## Camera Distortion Correction [¶](#Camera-Distortion-Correction)
+## Camera Distortion Correction [¶](#Camera-Distortion-Correction-)
 
 -----
 
@@ -167,7 +167,7 @@ pixel resolution loss is minimal.
 
 <span id="Projecting-the-Image"></span>
 
-## Projecting the Image [¶](#Projecting-the-Image)
+## Projecting the Image [¶](#Projecting-the-Image-)
 
 -----
 
@@ -191,7 +191,7 @@ parameters in your map template (e.g. ProjectionName).
 
 <span id="Related-ISIS-Applications"></span>
 
-### Related ISIS Applications [¶](#Related-ISIS-Applications)
+### Related ISIS Applications [¶](#Related-ISIS-Applications-)
 
 See the following ISIS documentation for information about the
 applications you will need to use to perform this procedure:

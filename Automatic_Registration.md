@@ -10,34 +10,34 @@
 
 <span id="Automatic-Registration"></span>
 
-# Automatic Registration [¶](#Automatic-Registration)
+# Automatic Registration [¶](#Automatic-Registration-)
 
 -----
 
-  - [Automatic Registration](#Automatic-Registration)
-      - [Introduction](#Introduction)
+  - [Automatic Registration](#Automatic-Registration-)
+      - [Introduction](#Introduction-)
       - [Match Algorithm Definition Files
-        (PVL)](#Match-Algorithm-Definition-Files-PVL)
-      - [Match Algorithms](#Match-Algorithms)
-          - [Maximum Correlation](#Maximum-Correlation)
-          - [Minimum Difference](#Minimum-Difference)
-      - [Tolerance](#Tolerance)
-      - [Chips](#Chips)
-          - [Pattern Chip](#Pattern-Chip)
-          - [Search Chip](#Search-Chip)
+        (PVL)](#Match-Algorithm-Definition-Files-PVL-)
+      - [Match Algorithms](#Match-Algorithms-)
+          - [Maximum Correlation](#Maximum-Correlation-)
+          - [Minimum Difference](#Minimum-Difference-)
+      - [Tolerance](#Tolerance-)
+      - [Chips](#Chips-)
+          - [Pattern Chip](#Pattern-Chip-)
+          - [Search Chip](#Search-Chip-)
       - [Restricting Input Pixel
-        Ranges](#Restricting-Input-Pixel-Ranges)
-          - [Valid Minimum/Maximum](#Valid-MinimumMaximum)
+        Ranges](#Restricting-Input-Pixel-Ranges-)
+          - [Valid Minimum/Maximum](#Valid-MinimumMaximum-)
           - [Valid Pixel Count
-            (ValidPercent)](#Valid-Pixel-Count-ValidPercent)
-      - [Fit Chip](#Fit-Chip)
-      - [Sub-Pixel Accuracy](#Sub-Pixel-Accuracy)
-          - [Surface Modeling](#Surface-Modeling)
-      - [AutoRegDefaults](#AutoRegDefaults)
+            (ValidPercent)](#Valid-Pixel-Count-ValidPercent-)
+      - [Fit Chip](#Fit-Chip-)
+      - [Sub-Pixel Accuracy](#Sub-Pixel-Accuracy-)
+          - [Surface Modeling](#Surface-Modeling-)
+      - [AutoRegDefaults](#AutoRegDefaults-)
 
 <span id="Introduction"></span>
 
-## Introduction [¶](#Introduction)
+## Introduction [¶](#Introduction-)
 
 -----
 
@@ -67,7 +67,7 @@ Examples:
 
 <span id="Match-Algorithm-Definition-Files-PVL"></span>
 
-## Match Algorithm Definition Files (PVL) [¶](#Match-Algorithm-Definition-Files-PVL)
+## Match Algorithm Definition Files (PVL) [¶](#Match-Algorithm-Definition-Files-PVL-)
 
 -----
 
@@ -90,13 +90,13 @@ application called:
 
 <span id="Match-Algorithms"></span>
 
-## Match Algorithms [¶](#Match-Algorithms)
+## Match Algorithms [¶](#Match-Algorithms-)
 
 -----
 
 <span id="Maximum-Correlation"></span>
 
-### Maximum Correlation [¶](#Maximum-Correlation)
+### Maximum Correlation [¶](#Maximum-Correlation-)
 
 The Maximum Correlation match algorithm is most commonly used. The
 algorithm computes a  
@@ -132,7 +132,7 @@ Maximum Correlation Algorithm.
 
 <span id="Minimum-Difference"></span>
 
-### Minimum Difference [¶](#Minimum-Difference)
+### Minimum Difference [¶](#Minimum-Difference-)
 
 The Minimum Difference match algorithm performs a subtraction of the
 [Pattern Chip](fixit.wr.usgs.gov) and the sub-region of the [Search
@@ -165,7 +165,7 @@ Minimum Difference Algorithm.
 
 <span id="Tolerance"></span>
 
-## Tolerance [¶](#Tolerance)
+## Tolerance [¶](#Tolerance-)
 
 -----
 
@@ -184,7 +184,7 @@ applications as " **FitChipToleranceNotMet** " or "
 
 <span id="Chips"></span>
 
-## Chips [¶](#Chips)
+## Chips [¶](#Chips-)
 
 -----
 
@@ -200,7 +200,7 @@ M-Line region of an image. Basic elements of a chip are:
 
 <span id="Pattern-Chip"></span>
 
-### Pattern Chip [¶](#Pattern-Chip)
+### Pattern Chip [¶](#Pattern-Chip-)
 
 A Pattern Chip will contain the data you would like to match. This
 Pattern Chip is basically extracted from the 'Reference' image (it is
@@ -243,7 +243,7 @@ N + M \>= 3. This ensures that the pattern is not a single pixel.
 
 <span id="Search-Chip"></span>
 
-### Search Chip [¶](#Search-Chip)
+### Search Chip [¶](#Search-Chip-)
 
 A Search Chip is the sub-area of the image cube that the pattern might
 be found in. The [Pattern Chip](fixit.wr.usgs.gov) is walked through the
@@ -302,7 +302,7 @@ accuracy. (Refer to: [Sub-Pixel\_Definition](Isis_Cube_Format) ).
 
 <span id="Restricting-Input-Pixel-Ranges"></span>
 
-## Restricting Input Pixel Ranges [¶](#Restricting-Input-Pixel-Ranges)
+## Restricting Input Pixel Ranges [¶](#Restricting-Input-Pixel-Ranges-)
 
 -----
 
@@ -328,7 +328,7 @@ ValidPercent tests are reported by the autoreg applications as "
 
 <span id="Valid-MinimumMaximum"></span>
 
-### Valid Minimum/Maximum [¶](#Valid-MinimumMaximum)
+### Valid Minimum/Maximum [¶](#Valid-MinimumMaximum-)
 
 Input image pixels ( [DN](DN) ) values may be excluded from the match
 algorithm if they fall outside of a specific range. The ranges can be
@@ -364,7 +364,7 @@ The ranges are handled via the PVL as follows:
 
 <span id="Valid-Pixel-Count-ValidPercent"></span>
 
-### Valid Pixel Count (ValidPercent) [¶](#Valid-Pixel-Count-ValidPercent)
+### Valid Pixel Count (ValidPercent) [¶](#Valid-Pixel-Count-ValidPercent-)
 
 ValidPercent defines the percentage of valid data that is required
 within the Pattern Chip or Search Chip. The parameter can be set in
@@ -392,7 +392,7 @@ the search area will use the same value.
 
 <span id="Fit-Chip"></span>
 
-## Fit Chip [¶](#Fit-Chip)
+## Fit Chip [¶](#Fit-Chip-)
 
 -----
 
@@ -417,7 +417,7 @@ display application
 
 <span id="Sub-Pixel-Accuracy"></span>
 
-## Sub-Pixel Accuracy [¶](#Sub-Pixel-Accuracy)
+## Sub-Pixel Accuracy [¶](#Sub-Pixel-Accuracy-)
 
 -----
 
@@ -454,7 +454,7 @@ omitted.
 
 <span id="Surface-Modeling"></span>
 
-### Surface Modeling [¶](#Surface-Modeling)
+### Surface Modeling [¶](#Surface-Modeling-)
 
 A continuous mathematical surface is modeled based on the data within
 the [Fit Chip](fixit.wr.usgs.gov) . A 2nd degree 2-dimensional
@@ -469,7 +469,7 @@ spherical surface with a single high peak.
 
 <span id="AutoRegDefaults"></span>
 
-## AutoRegDefaults [¶](#AutoRegDefaults)
+## AutoRegDefaults [¶](#AutoRegDefaults-)
 
 -----
 

@@ -10,25 +10,25 @@
 
 <span id="Viking-Orbiter-Mission"></span>
 
-# Viking Orbiter Mission [¶](#Viking-Orbiter-Mission)
+# Viking Orbiter Mission [¶](#Viking-Orbiter-Mission-)
 
 -----
 
-  - [Viking Orbiter Mission](#Viking-Orbiter-Mission)
-      - [Brief Mission Summary](#Brief-Mission-Summary)
-      - [Science Goals](#Science-Goals)
-      - [Science Instruments](#Science-Instruments)
+  - [Viking Orbiter Mission](#Viking-Orbiter-Mission-)
+      - [Brief Mission Summary](#Brief-Mission-Summary-)
+      - [Science Goals](#Science-Goals-)
+      - [Science Instruments](#Science-Instruments-)
       - [References & Related
-        Resources](#References-amp-Related-Resources)
+        Resources](#References--Related-Resources-)
           - [Viking Orbiter Mission and
-            Instrument](#Viking-Orbiter-Mission-and-Instrument)
-          - [Viking Orbiters](#Viking-Orbiters)
+            Instrument](#Viking-Orbiter-Mission-and-Instrument-)
+          - [Viking Orbiters](#Viking-Orbiters-)
       - [Planetary Data System (PDS) Information and Data Search
-        Tools](#Planetary-Data-System-PDS-Information-and-Data-Search-Tools)
+        Tools](#Planetary-Data-System-PDS-Information-and-Data-Search-Tools-)
 
 <span id="Brief-Mission-Summary"></span>
 
-## Brief Mission Summary [¶](#Brief-Mission-Summary)
+## Brief Mission Summary [¶](#Brief-Mission-Summary-)
 
 -----
 
@@ -50,7 +50,7 @@ September 3, 1976.
 
 <span id="Science-Goals"></span>
 
-## Science Goals [¶](#Science-Goals)
+## Science Goals [¶](#Science-Goals-)
 
 The Orbiters imaged the entire surface of Mars at a resolution of 150 to
 300 meters, and selected areas at 8 meters. The Viking 2 Orbiter was
@@ -59,7 +59,7 @@ on August 17, 1980, after over 1400 orbits.
 
 <span id="Science-Instruments"></span>
 
-## Science Instruments [¶](#Science-Instruments)
+## Science Instruments [¶](#Science-Instruments-)
 
 **The Viking Visual Imaging Subsystem (VIS)** on the orbiter consisted
 of twin high-resolution, slow-scan television framing cameras mounted on
@@ -93,13 +93,13 @@ converted to an 8-bit number by multiplying by 2.
 
 <span id="References-amp-Related-Resources"></span>
 
-## References & Related Resources [¶](#References-amp-Related-Resources)
+## References & Related Resources [¶](#References--Related-Resources-)
 
 -----
 
 <span id="Viking-Orbiter-Mission-and-Instrument"></span>
 
-### Viking Orbiter Mission and Instrument [¶](#Viking-Orbiter-Mission-and-Instrument)
+### Viking Orbiter Mission and Instrument [¶](#Viking-Orbiter-Mission-and-Instrument-)
 
   - [Mission Summary](http://nssdc.gsfc.nasa.gov/planetary/viking.html)
   - [NASA Viking 1 Mission
@@ -109,7 +109,7 @@ converted to an 8-bit number by multiplying by 2.
 
 <span id="Viking-Orbiters"></span>
 
-### Viking Orbiters [¶](#Viking-Orbiters)
+### Viking Orbiters [¶](#Viking-Orbiters-)
 
   - [Viking 1 Orbiter
     Overview](http://nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1975-075A)
@@ -120,7 +120,7 @@ converted to an 8-bit number by multiplying by 2.
 
 <span id="Planetary-Data-System-PDS-Information-and-Data-Search-Tools"></span>
 
-## Planetary Data System (PDS) Information and Data Search Tools [¶](#Planetary-Data-System-PDS-Information-and-Data-Search-Tools)
+## Planetary Data System (PDS) Information and Data Search Tools [¶](#Planetary-Data-System-PDS-Information-and-Data-Search-Tools-)
 
 -----
 

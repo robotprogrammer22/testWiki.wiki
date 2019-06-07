@@ -10,7 +10,7 @@
 
 <span id="Image-Registration"></span>
 
-# Image Registration [¶](#Image-Registration)
+# Image Registration [¶](#Image-Registration-)
 
 -----
 
@@ -32,7 +32,7 @@ control network.
 
 <span id="Creating-a-Tie-Point-Control-Network"></span>
 
-## Creating a Tie-Point Control Network [¶](#Creating-a-Tie-Point-Control-Network)
+## Creating a Tie-Point Control Network [¶](#Creating-a-Tie-Point-Control-Network-)
 
 -----
 
@@ -47,7 +47,7 @@ control network.
 
 <span id="Related-ISIS3-Applications"></span>
 
-## Related ISIS3 Applications [¶](#Related-ISIS3-Applications)
+## Related ISIS3 Applications [¶](#Related-ISIS3-Applications-)
 
 -----
 

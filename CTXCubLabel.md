@@ -10,7 +10,7 @@
 
 <span id="Isis-Cue-Label"></span>
 
-# Isis Cue Label [¶](#Isis-Cue-Label)
+# Isis Cue Label [¶](#Isis-Cue-Label-)
 
     Object = IsisCube
       Object = Core

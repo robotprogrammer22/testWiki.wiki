@@ -10,40 +10,40 @@
 
 <span id="General-Utility"></span>
 
-# General Utility [¶](#General-Utility)
+# General Utility [¶](#General-Utility-)
 
 -----
 
-  - [General Utility](#General-Utility)
-      - [Introduction](#Introduction)
-      - [String Parameters](#String-Parameters)
-      - [Input Data](#Input-Data)
+  - [General Utility](#General-Utility-)
+      - [Introduction](#Introduction-)
+      - [String Parameters](#String-Parameters-)
+      - [Input Data](#Input-Data-)
       - [Requirements and result of
-        operators](#Requirements-and-result-of-operators)
-      - [Create only an output file](#Create-only-an-output-file)
+        operators](#Requirements-and-result-of-operators-)
+      - [Create only an output file](#Create-only-an-output-file-)
       - [Apply equations to existing cube
-        files](#Apply-equations-to-existing-cube-files)
+        files](#Apply-equations-to-existing-cube-files-)
           - [Create an output cube that isolates all pixel values
             greater than .00015 for band
-            1:](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-band-1)
+            1:](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-band-1-)
           - [Create an output cube that isolates all pixel values
             greater than .00015 for band1 and retains the input DN
-            values:](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-band1-and-retains-the-input-DN-values)
+            values:](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-band1-and-retains-the-input-DN-values-)
           - [Create an output cube that isolates all pixel values
             greater than .00015 for all
-            bands:](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-all-bands)
+            bands:](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-all-bands-)
           - [Apply a gamma stretch to an input
-            file:](#Apply-a-gamma-stretch-to-an-input-file)
+            file:](#Apply-a-gamma-stretch-to-an-input-file-)
           - [Create an output cube that divides the input pixel by the
             cosine of the incidence angle to perform a simple
             photometric
-            correction:](#Create-an-output-cube-that-divides-the-input-pixel-by-the-cosine-of-the-incidence-angle-to-perform-a-simple-photometric-correction)
+            correction:](#Create-an-output-cube-that-divides-the-input-pixel-by-the-cosine-of-the-incidence-angle-to-perform-a-simple-photometric-correction-)
       - [Other command line entry
-        examples:](#Other-command-line-entry-examples)
+        exles:](#Other-command-line-entry-exles-)
 
 <span id="Introduction"></span>
 
-## Introduction [¶](#Introduction)
+## Introduction [¶](#Introduction-)
 
 -----
 
@@ -59,7 +59,7 @@ modulus (%), AND, and OR operators are not implemented yet.
 
 <span id="String-Parameters"></span>
 
-## String Parameters [¶](#String-Parameters)
+## String Parameters [¶](#String-Parameters-)
 
 -----
 
@@ -156,7 +156,7 @@ Note: some instructions may be outdated.
 
 <span id="Input-Data"></span>
 
-## Input Data [¶](#Input-Data)
+## Input Data [¶](#Input-Data-)
 
 -----
 
@@ -181,7 +181,7 @@ or
 
 <span id="Requirements-and-result-of-operators"></span>
 
-## Requirements and result of operators [¶](#Requirements-and-result-of-operators)
+## Requirements and result of operators [¶](#Requirements-and-result-of-operators-)
 
 -----
 
@@ -266,7 +266,7 @@ Operators:
 
 <span id="Create-only-an-output-file"></span>
 
-## Create only an output file [¶](#Create-only-an-output-file)
+## Create only an output file [¶](#Create-only-an-output-file-)
 
 -----
 
@@ -294,13 +294,13 @@ converting to radians first:
 
 <span id="Apply-equations-to-existing-cube-files"></span>
 
-## Apply equations to existing cube files [¶](#Apply-equations-to-existing-cube-files)
+## Apply equations to existing cube files [¶](#Apply-equations-to-existing-cube-files-)
 
 -----
 
 <span id="Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-band-1"></span>
 
-### Create an output cube that isolates all pixel values greater than .00015 for band 1: [¶](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-band-1)
+### Create an output cube that isolates all pixel values greater than .00015 for band 1: [¶](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-band-1-)
 
     fx f1=I10645014RDR.lev1crop.cub+1 to=mask1.cub equ="f1>.00015"
 
@@ -310,7 +310,7 @@ Note: The DN values are now "0" and "1"
 
 <span id="Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-band1-and-retains-the-input-DN-values"></span>
 
-### Create an output cube that isolates all pixel values greater than .00015 for band1 and retains the input DN values: [¶](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-band1-and-retains-the-input-DN-values)
+### Create an output cube that isolates all pixel values greater than .00015 for band1 and retains the input DN values: [¶](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-band1-and-retains-the-input-DN-values-)
 
     fx f1=I10645014RDR.lev1crop.cub+1 to=mask2.cub equ="f1*(f1>.00015)"
 
@@ -321,7 +321,7 @@ less than 0.00015
 
 <span id="Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-all-bands"></span>
 
-### Create an output cube that isolates all pixel values greater than .00015 for all bands: [¶](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-all-bands)
+### Create an output cube that isolates all pixel values greater than .00015 for all bands: [¶](#Create-an-output-cube-that-isolates-all-pixel-values-greater-than-00015-for-all-bands-)
 
     fx f1=I10645014RDR.lev1crop.cub to=mask3.cub equ="f1*(f1>.00015)"
 
@@ -386,7 +386,7 @@ file.
 
 <span id="Apply-a-gamma-stretch-to-an-input-file"></span>
 
-### Apply a gamma stretch to an input file: [¶](#Apply-a-gamma-stretch-to-an-input-file)
+### Apply a gamma stretch to an input file: [¶](#Apply-a-gamma-stretch-to-an-input-file-)
 
     fx f1=B10_013516_1520_XN_28S285W_eo.cub to=B10_013516_1520_XN_28S285W_eo_gst.cub equation="{[cubemax(f1)-abs(cubemin(f1))]*{[f1-abs(cubemin(f1))]/[cubemax(f1)-abs(cubemin(f1))]}^(1.0/1.8)}
 
@@ -476,7 +476,7 @@ partial list of the label contents to show as example:
 
 <span id="Create-an-output-cube-that-divides-the-input-pixel-by-the-cosine-of-the-incidence-angle-to-perform-a-simple-photometric-correction"></span>
 
-### Create an output cube that divides the input pixel by the cosine of the incidence angle to perform a simple photometric correction: [¶](#Create-an-output-cube-that-divides-the-input-pixel-by-the-cosine-of-the-incidence-angle-to-perform-a-simple-photometric-correction)
+### Create an output cube that divides the input pixel by the cosine of the incidence angle to perform a simple photometric correction: [¶](#Create-an-output-cube-that-divides-the-input-pixel-by-the-cosine-of-the-incidence-angle-to-perform-a-simple-photometric-correction-)
 
     fx f1=P20_008770_1328_XI_47S308W_eo.cub to=fx_cosi.cub equation="f1/cos(rads(ina(f1)))
 
@@ -487,7 +487,7 @@ throughout the image.
 
 <span id="Other-command-line-entry-examples"></span>
 
-## Other command line entry examples: [¶](#Other-command-line-entry-examples)
+## Other command line entry exles: [¶](#Other-command-line-entry-exles-)
 
 -----
 

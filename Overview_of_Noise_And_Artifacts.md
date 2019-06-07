@@ -10,7 +10,7 @@
 
 <span id="Overview-of-Noise-and-Artifacts"></span>
 
-# Overview of Noise and Artifacts [¶](#Overview-of-Noise-and-Artifacts)
+# Overview of Noise and Artifacts [¶](#Overview-of-Noise-and-Artifacts-)
 
 -----
 
@@ -25,7 +25,7 @@ calibration process.
 
 <span id="What-is-noise"></span>
 
-## What is noise? [¶](#What-is-noise)
+## What is noise? [¶](#What-is-noise-)
 
 -----
 
@@ -69,7 +69,7 @@ are three categories of noise:
 
 <span id="What-are-artifacts"></span>
 
-## What are artifacts? [¶](#What-are-artifacts)
+## What are artifacts? [¶](#What-are-artifacts-)
 
 -----
 

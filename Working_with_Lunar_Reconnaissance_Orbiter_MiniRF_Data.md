@@ -10,60 +10,60 @@
 
 <span id="Working-with-Lunar-Reconnaissance-Orbiter-MiniRF-Data"></span>
 
-# Working with Lunar Reconnaissance Orbiter MiniRF Data [¶](#Working-with-Lunar-Reconnaissance-Orbiter-MiniRF-Data)
+# Working with Lunar Reconnaissance Orbiter MiniRF Data [¶](#Working-with-Lunar-Reconnaissance-Orbiter-MiniRF-Data-)
 
 -----
 
   - [Working with Lunar Reconnaissance Orbiter MiniRF
-    Data](#Working-with-Lunar-Reconnaissance-Orbiter-MiniRF-Data)
+    Data](#Working-with-Lunar-Reconnaissance-Orbiter-MiniRF-Data-)
   - [ISIS3 Processing of MiniRF S-zoom
-    data](#ISIS3-Processing-of-MiniRF-S-zoom-data)
-      - [S-Zoom (LSZ)](#S-Zoom-LSZ)
-          - [Data Acquisition](#Data-Acquisition)
-          - [Data Ingestion](#Data-Ingestion)
+    data](#ISIS3-Processing-of-MiniRF-S-zoom-data-)
+      - [S-Zoom (LSZ)](#S-Zoom-LSZ-)
+          - [Data Acquisition](#Data-Acquisition-)
+          - [Data Ingestion](#Data-Ingestion-)
           - [spiceinit (Load NAIF SPICE
-            kernels)](#spiceinit-Load-NAIF-SPICE-kernels)
+            kernels)](#spiceinit-Load-NAIF-SPICE-kernels-)
       - [Generate Stoke Parameter
-        Images](#Generate-Stoke-Parameter-Images)
-          - [S1](#S1)
-          - [S2](#S2)
-          - [S3](#S3)
-          - [S4](#S4)
+        Images](#Generate-Stoke-Parameter-Images-)
+          - [S1](#S1-)
+          - [S2](#S2-)
+          - [S3](#S3-)
+          - [S4](#S4-)
       - [Replace invalid pixels along the vertical edge beyond the lunar
         data for the S1
-        file](#Replace-invalid-pixels-along-the-vertical-edge-beyond-the-lunar-data-for-the-S1-file)
+        file](#Replace-invalid-pixels-along-the-vertical-edge-beyond-the-lunar-data-for-the-S1-file-)
       - [Stack the masked S1\_NoZ output with S2, S3 and
-        S4](#Stack-the-masked-S1_NoZ-output-with-S2-S3-and-S4)
+        S4](#Stack-the-masked-S1_NoZ-output-with-S2-S3-and-S4-)
       - [Replace invalid pixels for stacked S2, S3 and
-        S4](#Replace-invalid-pixels-for-stacked-S2-S3-and-S4)
+        S4](#Replace-invalid-pixels-for-stacked-S2-S3-and-S4-)
       - [Reduce the 4-band stacked, cleaned cube to approximately 15
         meters/pixel (from the original 30
-        meters/pixel)](#Reduce-the-4-band-stacked-cleaned-cube-to-approximately-15-meterspixel-from-the-original-30-meterspixel)
+        meters/pixel)](#Reduce-the-4-band-stacked-cleaned-cube-to-approximately-15-meterspixel-from-the-original-30-meterspixel-)
       - [Create a maptemplate to map project the stacked and reduced
-        file](#Create-a-maptemplate-to-map-project-the-stacked-and-reduced-file)
+        file](#Create-a-maptemplate-to-map-project-the-stacked-and-reduced-file-)
       - [Map project the stacked and reduced
-        file](#Map-project-the-stacked-and-reduced-file)
-          - [CPR](#CPR)
+        file](#Map-project-the-stacked-and-reduced-file-)
+          - [CPR](#CPR-)
 
 <span id="ISIS3-Processing-of-MiniRF-S-zoom-data"></span>
 
-# **ISIS3** Processing of MiniRF S-zoom data [¶](#ISIS3-Processing-of-MiniRF-S-zoom-data)
+# **ISIS3** Processing of MiniRF S-zoom data [¶](#ISIS3-Processing-of-MiniRF-S-zoom-data-)
 
 -----
 
 <span id="S-Zoom-LSZ"></span>
 
-## S-Zoom (LSZ) [¶](#S-Zoom-LSZ)
+## S-Zoom (LSZ) [¶](#S-Zoom-LSZ-)
 
 -----
 
 <span id="Data-Acquisition"></span>
 
-### Data Acquisition [¶](#Data-Acquisition)
+### Data Acquisition [¶](#Data-Acquisition-)
 
 <span id="Data-Ingestion"></span>
 
-### Data Ingestion [¶](#Data-Ingestion)
+### Data Ingestion [¶](#Data-Ingestion-)
 
 Note:  
 \* Both the .LBL and .IMG must be in the same directory together  
@@ -82,7 +82,7 @@ data.
 
 <span id="spiceinit-Load-NAIF-SPICE-kernels"></span>
 
-### spiceinit (Load NAIF SPICE kernels) [¶](#spiceinit-Load-NAIF-SPICE-kernels)
+### spiceinit (Load NAIF SPICE kernels) [¶](#spiceinit-Load-NAIF-SPICE-kernels-)
 
 [SPICE (Spacecraft & Planetary ephemeredes, Instrument C-matrix and
 Event kernels)](SPICE)
@@ -100,11 +100,11 @@ Specify the "Smithed" SPK kernels for LRO (not a default in spiceinit)
 
 <span id="Generate-Stoke-Parameter-Images"></span>
 
-## Generate Stoke Parameter Images [¶](#Generate-Stoke-Parameter-Images)
+## Generate Stoke Parameter Images [¶](#Generate-Stoke-Parameter-Images-)
 
 <span id="S1"></span>
 
-### S1 [¶](#S1)
+### S1 [¶](#S1-)
 
     fx f1=LSZ_04485_1CD_XKU_87S205_V1_lev1.cub+1  f2=LSZ_04485_1CD_XKU_87S205_V1_lev1.cub+2  
        equation="f1 + f2" 
@@ -112,7 +112,7 @@ Specify the "Smithed" SPK kernels for LRO (not a default in spiceinit)
 
 <span id="S2"></span>
 
-### S2 [¶](#S2)
+### S2 [¶](#S2-)
 
     fx f1=LSZ_04485_1CD_XKU_87S205_V1_lev1.cub+1  f2=LSZ_04485_1CD_XKU_87S205_V1_lev1.cub+2  
        equation="f1 - f2" 
@@ -120,7 +120,7 @@ Specify the "Smithed" SPK kernels for LRO (not a default in spiceinit)
 
 <span id="S3"></span>
 
-### S3 [¶](#S3)
+### S3 [¶](#S3-)
 
     fx f1=LSZ_04485_1CD_XKU_87S205_V1_lev1.cub+3 
        equation="f1 * 2.0" 
@@ -128,7 +128,7 @@ Specify the "Smithed" SPK kernels for LRO (not a default in spiceinit)
 
 <span id="S4"></span>
 
-### S4 [¶](#S4)
+### S4 [¶](#S4-)
 
     fx f1=LSZ_04485_1CD_XKU_87S205_V1_lev1.cub+4 
        equation="f1 * -2.0" 
@@ -138,7 +138,7 @@ Specify the "Smithed" SPK kernels for LRO (not a default in spiceinit)
 
 <span id="Replace-invalid-pixels-along-the-vertical-edge-beyond-the-lunar-data-for-the-S1-file"></span>
 
-## Replace invalid pixels along the vertical edge beyond the lunar data for the S1 file [¶](#Replace-invalid-pixels-along-the-vertical-edge-beyond-the-lunar-data-for-the-S1-file)
+## Replace invalid pixels along the vertical edge beyond the lunar data for the S1 file [¶](#Replace-invalid-pixels-along-the-vertical-edge-beyond-the-lunar-data-for-the-S1-file-)
 
 The output pixels will be replaced with NULL  
 Example Command:
@@ -148,7 +148,7 @@ Example Command:
 
 <span id="Stack-the-masked-S1_NoZ-output-with-S2-S3-and-S4"></span>
 
-## Stack the masked S1\_NoZ output with S2, S3 and S4 [¶](#Stack-the-masked-S1_NoZ-output-with-S2-S3-and-S4)
+## Stack the masked S1\_NoZ output with S2, S3 and S4 [¶](#Stack-the-masked-S1_NoZ-output-with-S2-S3-and-S4-)
 
 Example Commands:
 
@@ -162,7 +162,7 @@ Example Commands:
 
 <span id="Replace-invalid-pixels-for-stacked-S2-S3-and-S4"></span>
 
-## Replace invalid pixels for stacked S2, S3 and S4 [¶](#Replace-invalid-pixels-for-stacked-S2-S3-and-S4)
+## Replace invalid pixels for stacked S2, S3 and S4 [¶](#Replace-invalid-pixels-for-stacked-S2-S3-and-S4-)
 
 The NULL values in the S1\_NoZ will applied to the remaining bands
 
@@ -170,7 +170,7 @@ The NULL values in the S1\_NoZ will applied to the remaining bands
 
 <span id="Reduce-the-4-band-stacked-cleaned-cube-to-approximately-15-meterspixel-from-the-original-30-meterspixel"></span>
 
-## Reduce the 4-band stacked, cleaned cube to approximately 15 meters/pixel (from the original 30 meters/pixel) [¶](#Reduce-the-4-band-stacked-cleaned-cube-to-approximately-15-meterspixel-from-the-original-30-meterspixel)
+## Reduce the 4-band stacked, cleaned cube to approximately 15 meters/pixel (from the original 30 meters/pixel) [¶](#Reduce-the-4-band-stacked-cleaned-cube-to-approximately-15-meterspixel-from-the-original-30-meterspixel-)
 
 Reduce will average the input pixels which results in an improved output
 instead of specifying the reduced resolution within a map template for
@@ -181,7 +181,7 @@ cam2map
 
 <span id="Create-a-maptemplate-to-map-project-the-stacked-and-reduced-file"></span>
 
-## Create a maptemplate to map project the stacked and reduced file [¶](#Create-a-maptemplate-to-map-project-the-stacked-and-reduced-file)
+## Create a maptemplate to map project the stacked and reduced file [¶](#Create-a-maptemplate-to-map-project-the-stacked-and-reduced-file-)
 
 Refer to:
 [Learning\_About\_Map\_Projections](Learning_About_Map_Projections)
@@ -205,7 +205,7 @@ End\_Group
 
 <span id="Map-project-the-stacked-and-reduced-file"></span>
 
-## Map project the stacked and reduced file [¶](#Map-project-the-stacked-and-reduced-file)
+## Map project the stacked and reduced file [¶](#Map-project-the-stacked-and-reduced-file-)
 
 For a mosaic, remember to make sure all images are projected to the same
 projection, clat, clon and map scale/resolution.  
@@ -221,7 +221,7 @@ To create a mosaic, refer to: **Power Tip: Making Mosaics**
 
 <span id="CPR"></span>
 
-### CPR [¶](#CPR)
+### CPR [¶](#CPR-)
 
 Create an 8-bit CPR cube from the Stokes-1 and Stokes-4 bands of the
 stacked cube or the multi-band mosaic:

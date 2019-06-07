@@ -10,21 +10,21 @@
 
 <span id="Level0-VIMS"></span>
 
-# Level0 VIMS [¶](#Level0-VIMS)
+# Level0 VIMS [¶](#Level0-VIMS-)
 
 -----
 
-  - [Level0 VIMS](#Level0-VIMS)
-      - [Data Acquisition](#Data-Acquisition)
-      - [Ingestion](#Ingestion)
+  - [Level0 VIMS](#Level0-VIMS-)
+      - [Data Acquisition](#Data-Acquisition-)
+      - [Ingestion](#Ingestion-)
       - [SPICE (Spacecraft & Planetary ephemeredes, Instrument C-matrix
         and Event
-        kernels)](#SPICE-Spacecraft-amp-Planetary-ephemeredes-Instrument-C-matrix-and-Event-kernels)
-      - [Raw Camera Geometry](#Raw-Camera-Geometry)
+        kernels)](#SPICE-Spacecraft--Planetary-ephemeredes-Instrument-C-matrix-and-Event-kernels-)
+      - [Raw Camera Geometry](#Raw-Camera-Geometry-)
 
 <span id="Data-Acquisition"></span>
 
-## Data Acquisition [¶](#Data-Acquisition)
+## Data Acquisition [¶](#Data-Acquisition-)
 
 -----
 
@@ -46,7 +46,7 @@ The IR and VIS data are archived together within the same 'cube' file.
 
 <span id="Ingestion"></span>
 
-## Ingestion [¶](#Ingestion)
+## Ingestion [¶](#Ingestion-)
 
 -----
 
@@ -78,7 +78,7 @@ bands)
 
 <span id="SPICE-Spacecraft-amp-Planetary-ephemeredes-Instrument-C-matrix-and-Event-kernels"></span>
 
-## [SPICE ( **S** pacecraft & **P** lanetary ephemeredes, **I** nstrument **C** -matrix and **E** vent kernels)](SPICE_Information) [¶](#SPICE-Spacecraft-amp-Planetary-ephemeredes-Instrument-C-matrix-and-Event-kernels)
+## [SPICE ( **S** pacecraft & **P** lanetary ephemeredes, **I** nstrument **C** -matrix and **E** vent kernels)](SPICE_Information) [¶](#SPICE-Spacecraft--Planetary-ephemeredes-Instrument-C-matrix-and-Event-kernels-)
 
 -----
 
@@ -96,7 +96,7 @@ A successful spiceinit allows further processing:
 
 <span id="Raw-Camera-Geometry"></span>
 
-## Raw Camera Geometry [¶](#Raw-Camera-Geometry)
+## Raw Camera Geometry [¶](#Raw-Camera-Geometry-)
 
 -----
 

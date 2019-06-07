@@ -10,7 +10,7 @@
 
 <span id="EDR"></span>
 
-# EDR [¶](#EDR)
+# EDR [¶](#EDR-)
 
 **Experiment Data Record**
 

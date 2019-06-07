@@ -10,58 +10,58 @@
 
 <span id="Autoseed"></span>
 
-# Autoseed [¶](#Autoseed)
+# Autoseed [¶](#Autoseed-)
 
 -----
 
 See Also: [autoseed Application
 Documentation](http://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/autoseed/autoseed.html)
 
-  - [Autoseed](#Autoseed)
-      - [Introduction](#Introduction)
-      - [What are overlap polygons?](#What-are-overlap-polygons)
-      - [What algorithms are available?](#What-algorithms-are-available)
+  - [Autoseed](#Autoseed-)
+      - [Introduction](#Introduction-)
+      - [What are overlap polygons?](#What-are-overlap-polygons-)
+      - [What algorithms are available?](#What-algorithms-are-available-)
       - [What are the required parameters for the different
-        algorithms?](#What-are-the-required-parameters-for-the-different-algorithms)
+        algorithms?](#What-are-the-required-parameters-for-the-different-algorithms-)
           - [What is the MinimumThickness
-            parameter?](#What-is-the-MinimumThickness-parameter)
+            parameter?](#What-is-the-MinimumThickness-parameter-)
           - [What is the MinimumArea
-            parameter?](#What-is-the-MinimumArea-parameter)
+            parameter?](#What-is-the-MinimumArea-parameter-)
           - [What are XSpacing and
-            YSpacing?](#What-are-XSpacing-and-YSpacing)
+            YSpacing?](#What-are-XSpacing-and-YSpacing-)
           - [What are MajorAxisPoints and
-            MinorAxisPoints?](#What-are-MajorAxisPoints-and-MinorAxisPoints)
+            MinorAxisPoints?](#What-are-MajorAxisPoints-and-MinorAxisPoints-)
       - [What programs must be run before running
-        autoseed?](#What-programs-must-be-run-before-running-autoseed)
+        autoseed?](#What-programs-must-be-run-before-running-autoseed-)
       - [How do you determine which algorithm to
-        use?](#How-do-you-determine-which-algorithm-to-use)
+        use?](#How-do-you-determine-which-algorithm-to-use-)
       - [How do you determine XSpacing and
-        YSpacing?](#How-do-you-determine-XSpacing-and-YSpacing)
+        YSpacing?](#How-do-you-determine-XSpacing-and-YSpacing-)
       - [What are the required parameters for autoseed and how do you
         run the
-        program?](#What-are-the-required-parameters-for-autoseed-and-how-do-you-run-the-program)
+        program?](#What-are-the-required-parameters-for-autoseed-and-how-do-you-run-the-program-)
       - [What is the result of
-        autoseed?](#What-is-the-result-of-autoseed)
+        autoseed?](#What-is-the-result-of-autoseed-)
       - [Examples of image footprint and tiepoints plotted with
         different parameter
-        settings.](#Examples-of-image-footprint-and-tiepoints-plotted-with-different-parameter-settings)
-          - [Coarse grid example](#Coarse-grid-example)
-          - [Fine grid example](#Fine-grid-example)
-          - [Coarse strip example](#Coarse-strip-example)
-          - [Fine strip example](#Fine-strip-example)
-          - [Limit example](#Limit-example)
-              - [Starting Point](#Starting-Point)
-              - [Step 1](#Step-1)
-              - [Step 2](#Step-2)
-              - [Step 3](#Step-3)
-              - [Step 4](#Step-4)
-      - [What is seedgrid?](#What-is-seedgrid)
+        settings.](#Exles-of-image-footprint-and-tiepoints-plotted-with-different-parameter-settings-)
+          - [Coarse grid exle](#Coarse-grid-exle-)
+          - [Fine grid exle](#Fine-grid-exle-)
+          - [Coarse strip exle](#Coarse-strip-exle-)
+          - [Fine strip exle](#Fine-strip-exle-)
+          - [Limit exle](#Limit-exle-)
+              - [Starting Point](#Starting-Point-)
+              - [Step 1](#Step-1-)
+              - [Step 2](#Step-2-)
+              - [Step 3](#Step-3-)
+              - [Step 4](#Step-4-)
+      - [What is seedgrid?](#What-is-seedgrid-)
           - [Example of running seedgrid as a command
-            line:](#Example-of-running-seedgrid-as-a-command-line)
+            line:](#Exle-of-running-seedgrid-as-a-command-line-)
 
 <span id="Introduction"></span>
 
-## Introduction [¶](#Introduction)
+## Introduction [¶](#Introduction-)
 
 -----
 
@@ -81,7 +81,7 @@ images.
 
 <span id="What-are-overlap-polygons"></span>
 
-## What are overlap polygons? [¶](#What-are-overlap-polygons)
+## What are overlap polygons? [¶](#What-are-overlap-polygons-)
 
 -----
 
@@ -97,7 +97,7 @@ overlap polygons in different shades of color.
 
 <span id="What-algorithms-are-available"></span>
 
-## What algorithms are available? [¶](#What-algorithms-are-available)
+## What algorithms are available? [¶](#What-algorithms-are-available-)
 
 -----
 
@@ -112,7 +112,7 @@ $ISIS3DATA/base/templates/autoseed/
 
 <span id="What-are-the-required-parameters-for-the-different-algorithms"></span>
 
-## What are the required parameters for the different algorithms? [¶](#What-are-the-required-parameters-for-the-different-algorithms)
+## What are the required parameters for the different algorithms? [¶](#What-are-the-required-parameters-for-the-different-algorithms-)
 
 -----
 
@@ -180,7 +180,7 @@ tie points:
 
 <span id="What-is-the-MinimumThickness-parameter"></span>
 
-### What is the *MinimumThickness* parameter? [¶](#What-is-the-MinimumThickness-parameter)
+### What is the *MinimumThickness* parameter? [¶](#What-is-the-MinimumThickness-parameter-)
 
 The MinimumThickness is used to exclude seeding tiepoints within
 polygons that are narrow slivers. If the thickness value is below the
@@ -196,7 +196,7 @@ caution because the calculated value for thickness may not be accurate.
 
 <span id="What-is-the-MinimumArea-parameter"></span>
 
-### What is the *MinimumArea* parameter? [¶](#What-is-the-MinimumArea-parameter)
+### What is the *MinimumArea* parameter? [¶](#What-is-the-MinimumArea-parameter-)
 
 The MinimumArea is used to specify what the smallest calculated value
 for the minimum area of an overlap polygon must be in order to seed
@@ -208,7 +208,7 @@ overlap polygons from being seeded with tiepoints.
 
 <span id="What-are-XSpacing-and-YSpacing"></span>
 
-### What are *XSpacing* and *YSpacing* ? [¶](#What-are-XSpacing-and-YSpacing)
+### What are *XSpacing* and *YSpacing* ? [¶](#What-are-XSpacing-and-YSpacing-)
 
 The *grid* and *strip* algorithms require the user to define XSpacing
 and YSpacing, and if nothing is entered the program will report an error
@@ -221,7 +221,7 @@ how dense the tiepoints are seeded. See [Examples](fixit.wr.usgs.gov) .
 
 <span id="What-are-MajorAxisPoints-and-MinorAxisPoints"></span>
 
-### What are *MajorAxisPoints* and *MinorAxisPoints* ? [¶](#What-are-MajorAxisPoints-and-MinorAxisPoints)
+### What are *MajorAxisPoints* and *MinorAxisPoints* ? [¶](#What-are-MajorAxisPoints-and-MinorAxisPoints-)
 
 These two parameters are only used for the *Limit* algorithm. The
 MajorAxisPoints is used to specify how many tiepoints to seed along the
@@ -234,7 +234,7 @@ polygons.
 
 <span id="What-programs-must-be-run-before-running-autoseed"></span>
 
-## What programs must be run before running autoseed? [¶](#What-programs-must-be-run-before-running-autoseed)
+## What programs must be run before running autoseed? [¶](#What-programs-must-be-run-before-running-autoseed-)
 
 -----
 
@@ -251,7 +251,7 @@ The following program requires a list of images as input:
 
 <span id="How-do-you-determine-which-algorithm-to-use"></span>
 
-## How do you determine which algorithm to use? [¶](#How-do-you-determine-which-algorithm-to-use)
+## How do you determine which algorithm to use? [¶](#How-do-you-determine-which-algorithm-to-use-)
 
 -----
 
@@ -310,7 +310,7 @@ range, longitude range, and a map template.
 
 <span id="How-do-you-determine-XSpacing-and-YSpacing"></span>
 
-## How do you determine XSpacing and YSpacing? [¶](#How-do-you-determine-XSpacing-and-YSpacing)
+## How do you determine XSpacing and YSpacing? [¶](#How-do-you-determine-XSpacing-and-YSpacing-)
 
 -----
 
@@ -362,7 +362,7 @@ for y-spacing.
 
 <span id="What-are-the-required-parameters-for-autoseed-and-how-do-you-run-the-program"></span>
 
-## What are the required parameters for autoseed and how do you run the program? [¶](#What-are-the-required-parameters-for-autoseed-and-how-do-you-run-the-program)
+## What are the required parameters for autoseed and how do you run the program? [¶](#What-are-the-required-parameters-for-autoseed-and-how-do-you-run-the-program-)
 
 -----
 
@@ -399,7 +399,7 @@ interface:
 
 <span id="What-is-the-result-of-autoseed"></span>
 
-## What is the result of autoseed? [¶](#What-is-the-result-of-autoseed)
+## What is the result of autoseed? [¶](#What-is-the-result-of-autoseed-)
 
 -----
 
@@ -505,13 +505,13 @@ be expanded to see additional columns.
 
 <span id="Examples-of-image-footprint-and-tiepoints-plotted-with-different-parameter-settings"></span>
 
-## Examples of image footprint and tiepoints plotted with different parameter settings. [¶](#Examples-of-image-footprint-and-tiepoints-plotted-with-different-parameter-settings)
+## Exles of image footprint and tiepoints plotted with different parameter settings. [¶](#Exles-of-image-footprint-and-tiepoints-plotted-with-different-parameter-settings-)
 
 -----
 
 <span id="Coarse-grid-example"></span>
 
-### Coarse *grid* example [¶](#Coarse-grid-example)
+### Coarse *grid* exle [¶](#Coarse-grid-exle-)
 
 | [![Clem\_grid1\_autoseed.png](attachments/thumbnail/854/500.png)](attachments/download/854/Clem_grid1_autoseed.png "Autoseed automatically seeded tiepoints for Clementine images") |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -533,7 +533,7 @@ to limit clustered tiepoints.
 
 <span id="Fine-grid-example"></span>
 
-### Fine *grid* example [¶](#Fine-grid-example)
+### Fine *grid* exle [¶](#Fine-grid-exle-)
 
 | [![Clem\_grid2\_autoseed.png](attachments/thumbnail/855/500.png)](attachments/download/855/Clem_grid2_autoseed.png "Autoseed automatically seeded tiepoints for Clementine images") |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -556,7 +556,7 @@ are more areas in shadows than normal.
 
 <span id="Coarse-strip-example"></span>
 
-### Coarse *strip* example [¶](#Coarse-strip-example)
+### Coarse *strip* exle [¶](#Coarse-strip-exle-)
 
 | [![Clem\_strip1\_autoseed.png](attachments/thumbnail/862/500.png)](attachments/download/862/Clem_strip1_autoseed.png "Autoseed automatically seeded tiepoints for Clementine images") |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -579,7 +579,7 @@ algorithm and some of the tiepoints are seeded in difference locations.
 
 <span id="Fine-strip-example"></span>
 
-### Fine *strip* example [¶](#Fine-strip-example)
+### Fine *strip* exle [¶](#Fine-strip-exle-)
 
 | [![Clem\_strip2\_autoseed.png](attachments/thumbnail/863/500.png)](attachments/download/863/Clem_strip2_autoseed.png "Autoseed automatically seeded tiepoints for Clementine images") |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -603,11 +603,11 @@ clustered along polygon boundaries for this test.
 
 <span id="Limit-example"></span>
 
-### *Limit* example [¶](#Limit-example)
+### *Limit* exle [¶](#Limit-exle-)
 
 <span id="Starting-Point"></span>
 
-#### Starting Point [¶](#Starting-Point)
+#### Starting Point [¶](#Starting-Point-)
 
 [![Clem\_limit1\_autoseed.png](attachments/thumbnail/857/700.png)](attachments/download/857/Clem_limit1_autoseed.png "Clem_limit1_autoseed.png")
 
@@ -622,7 +622,7 @@ The starting point.
 
 <span id="Step-1"></span>
 
-#### Step 1 [¶](#Step-1)
+#### Step 1 [¶](#Step-1-)
 
 [![Clem\_limit2\_autoseed.png](attachments/thumbnail/859/700.png)](attachments/download/859/Clem_limit2_autoseed.png "Clem_limit2_autoseed.png")
 
@@ -638,7 +638,7 @@ fewer tiepoints.
 
 <span id="Step-2"></span>
 
-#### Step 2 [¶](#Step-2)
+#### Step 2 [¶](#Step-2-)
 
 [![Clem\_limit3\_autoseed.png](attachments/thumbnail/858/700.png)](attachments/download/858/Clem_limit3_autoseed.png "Clem_limit3_autoseed.png")
 
@@ -654,7 +654,7 @@ polygons.
 
 <span id="Step-3"></span>
 
-#### Step 3 [¶](#Step-3)
+#### Step 3 [¶](#Step-3-)
 
 [![Clem\_limit4\_autoseed.png](attachments/thumbnail/860/700.png)](attachments/download/860/Clem_limit4_autoseed.png "Clem_limit4_autoseed.png")
 
@@ -670,7 +670,7 @@ small polygons.
 
 <span id="Step-4"></span>
 
-#### Step 4 [¶](#Step-4)
+#### Step 4 [¶](#Step-4-)
 
 [![Clem\_limit5\_autoseed.png](attachments/thumbnail/912/700.png)](attachments/download/912/Clem_limit5_autoseed.png "Clem_limit5_autoseed.png")
 
@@ -684,7 +684,7 @@ were still too close together especially along the polygon boundaries.
 
 <span id="What-is-seedgrid"></span>
 
-## What is **seedgrid** ? [¶](#What-is-seedgrid)
+## What is **seedgrid** ? [¶](#What-is-seedgrid-)
 
 -----
 
@@ -700,7 +700,7 @@ image.
 
 <span id="Example-of-running-seedgrid-as-a-command-line"></span>
 
-### Example of running seedgrid as a command line: [¶](#Example-of-running-seedgrid-as-a-command-line)
+### Exle of running seedgrid as a command line: [¶](#Exle-of-running-seedgrid-as-a-command-line-)
 
     seedgrid target=Mars minlat=0 maxlat=5 minlon=0 maxlon=6 
     spacing=latlon latstep=1 lonstep=1 networkid=Seedgrid1 

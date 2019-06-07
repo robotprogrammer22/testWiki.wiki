@@ -10,7 +10,7 @@
 
 <span id="Target-Location"></span>
 
-# Target Location [¶](#Target-Location)
+# Target Location [¶](#Target-Location-)
 
 ![](attachments/download/1078/670px-TargetLocation.png)
 

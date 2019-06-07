@@ -10,53 +10,53 @@
 
 <span id="Working-with-Mars-Reconnaissance-Orbiter-CTX-Data"></span>
 
-# Working with Mars Reconnaissance Orbiter CTX Data [¶](#Working-with-Mars-Reconnaissance-Orbiter-CTX-Data)
+# Working with Mars Reconnaissance Orbiter CTX Data [¶](#Working-with-Mars-Reconnaissance-Orbiter-CTX-Data-)
 
 -----
 
   - [Working with Mars Reconnaissance Orbiter CTX
-    Data](#Working-with-Mars-Reconnaissance-Orbiter-CTX-Data)
-      - [About MRO CTX](#About-MRO-CTX)
-          - [Instrument Overview](#Instrument-Overview)
-          - [Technical Details](#Technical-Details)
+    Data](#Working-with-Mars-Reconnaissance-Orbiter-CTX-Data-)
+      - [About MRO CTX](#About-MRO-CTX-)
+          - [Instrument Overview](#Instrument-Overview-)
+          - [Technical Details](#Technical-Details-)
           - [Reference & Related
-            Resources](#Reference-amp-Related-Resources)
-      - [Processing CTX Data](#Processing-CTX-Data)
+            Resources](#Reference--Related-Resources-)
+      - [Processing CTX Data](#Processing-CTX-Data-)
       - [Level 0 Processing - Data Acquisition &
-        Ingestion](#Level-0-Processing-Data-Acquisition-amp-Ingestion)
-      - [File Naming Convention](#File-Naming-Convention)
-      - [Planetary Image Atlas](#Planetary-Image-Atlas)
-          - [Search](#Search)
-          - [Browsing by Volume](#Browsing-by-Volume)
-      - [Downloading CTX images](#Downloading-CTX-images)
-          - [From the PDS website](#From-the-PDS-website)
+        Ingestion](#Level-0-Processing-Data-Acquisition--Ingestion-)
+      - [File Naming Convention](#File-Naming-Convention-)
+      - [Planetary Image Atlas](#Planetary-Image-Atlas-)
+          - [Search](#Search-)
+          - [Browsing by Volume](#Browsing-by-Volume-)
+      - [Downloading CTX images](#Downloading-CTX-images-)
+          - [From the PDS website](#From-the-PDS-website-)
           - [Use ISIS3 edrget
-            Application](#Use-ISIS3-edrget-Application)
-          - [Related ISIS3 Applications](#Related-ISIS3-Applications)
-      - [Importing CTX Data](#Importing-CTX-Data)
+            Application](#Use-ISIS3-edrget-Application-)
+          - [Related ISIS3 Applications](#Related-ISIS3-Applications-)
+      - [Importing CTX Data](#Importing-CTX-Data-)
           - [Ingesting CTX EDR image into
-            ISIS3](#Ingesting-CTX-EDR-image-into-ISIS3)
-          - [Related ISIS3 Applications](#Related-ISIS3-Applications-2)
-      - [Adding SPICE](#Adding-SPICE)
-          - [Related ISIS3 Applications](#Related-ISIS3-Applications-3)
-      - [Level 1 Processing](#Level-1-Processing)
+            ISIS3](#Ingesting-CTX-EDR-image-into-ISIS3-)
+          - [Related ISIS3 Applications](#Related-ISIS3-Applications-2-)
+      - [Adding SPICE](#Adding-SPICE-)
+          - [Related ISIS3 Applications](#Related-ISIS3-Applications-3-)
+      - [Level 1 Processing](#Level-1-Processing-)
       - [Overview of Radiometric
-        Calibration](#Overview-of-Radiometric-Calibration)
+        Calibration](#Overview-of-Radiometric-Calibration-)
       - [Radiometric Calibration of CTX
-        Data](#Radiometric-Calibration-of-CTX-Data)
-          - [Related ISIS3 Applications](#Related-ISIS3-Applications-4)
+        Data](#Radiometric-Calibration-of-CTX-Data-)
+          - [Related ISIS3 Applications](#Related-ISIS3-Applications-4-)
       - [Overview of Noise And
-        Artifacts](#Overview-of-Noise-And-Artifacts)
+        Artifacts](#Overview-of-Noise-And-Artifacts-)
       - [Removing Vertical Striping Due to Even/Odd Dectector
-        Readout](#Removing-Vertical-Striping-Due-to-EvenOdd-Dectector-Readout)
+        Readout](#Removing-Vertical-Striping-Due-to-EvenOdd-Dectector-Readout-)
       - [Overview of Map Projecting
-        Images](#Overview-of-Map-Projecting-Images)
-          - [The Map Template](#The-Map-Template)
-          - [Projecting the Image](#Projecting-the-Image)
+        Images](#Overview-of-Map-Projecting-Images-)
+          - [The Map Template](#The-Map-Template-)
+          - [Projecting the Image](#Projecting-the-Image-)
 
 <span id="About-MRO-CTX"></span>
 
-## About MRO CTX [¶](#About-MRO-CTX)
+## About MRO CTX [¶](#About-MRO-CTX-)
 
 -----
 
@@ -65,7 +65,7 @@ Mission](Working_with_Mars_Reconnaissance_Orbiter_\(MRO\)_Data)
 
 <span id="Instrument-Overview"></span>
 
-### Instrument Overview [¶](#Instrument-Overview)
+### Instrument Overview [¶](#Instrument-Overview-)
 
 CTX collects data simultaneously with the HiRISE camera and CRISM
 spectrometer. As the name suggests, CTX provides the wider context for
@@ -80,7 +80,7 @@ meters of the Martian surface.
 
 <span id="Technical-Details"></span>
 
-### Technical Details [¶](#Technical-Details)
+### Technical Details [¶](#Technical-Details-)
 
 The CTX camera obtains grayscale images of the martian surface. A
 typical CTX image is maybe as wide as 30 kilometers and as long as 160
@@ -102,7 +102,7 @@ The team lead and supplier of CTX is Mike Malin from
 
 <span id="Reference-amp-Related-Resources"></span>
 
-### Reference & Related Resources [¶](#Reference-amp-Related-Resources)
+### Reference & Related Resources [¶](#Reference--Related-Resources-)
 
   - [CTX instrument
     description](http://mars.jpl.nasa.gov/mro/mission/instruments/ctx/)
@@ -113,7 +113,7 @@ The team lead and supplier of CTX is Mike Malin from
 
 <span id="Processing-CTX-Data"></span>
 
-## Processing CTX Data [¶](#Processing-CTX-Data)
+## Processing CTX Data [¶](#Processing-CTX-Data-)
 
 -----
 
@@ -142,7 +142,7 @@ includes the following steps:
 
 <span id="Level-0-Processing-Data-Acquisition-amp-Ingestion"></span>
 
-## Level 0 Processing - Data Acquisition & Ingestion [¶](#Level-0-Processing-Data-Acquisition-amp-Ingestion)
+## Level 0 Processing - Data Acquisition & Ingestion [¶](#Level-0-Processing-Data-Acquisition--Ingestion-)
 
 -----
 
@@ -162,7 +162,7 @@ There are three major components of level zero processing which are:
 
 <span id="File-Naming-Convention"></span>
 
-## File Naming Convention [¶](#File-Naming-Convention)
+## File Naming Convention [¶](#File-Naming-Convention-)
 
 -----
 
@@ -191,7 +191,7 @@ Where:
 
 <span id="Planetary-Image-Atlas"></span>
 
-## Planetary Image Atlas [¶](#Planetary-Image-Atlas)
+## Planetary Image Atlas [¶](#Planetary-Image-Atlas-)
 
 -----
 
@@ -217,7 +217,7 @@ lesson, we will focus on CTX data.
 
 <span id="Search"></span>
 
-### Search [¶](#Search)
+### Search [¶](#Search-)
 
 The PDS Planetary Image Atlas provides a *Product Search* tool to
 interrogate the collection of CTX images. This tool lets us query
@@ -250,7 +250,7 @@ perform the search and access the results.
 
 <span id="Browsing-by-Volume"></span>
 
-### Browsing by Volume [¶](#Browsing-by-Volume)
+### Browsing by Volume [¶](#Browsing-by-Volume-)
 
 You can also go to the online data and Browse Online Data Volumes, which
 offers FTP access to the image data archive. This allows you to look at
@@ -262,7 +262,7 @@ Browse Online Data Volumes and choose a volume to look at.
 
 <span id="Downloading-CTX-images"></span>
 
-## Downloading CTX images [¶](#Downloading-CTX-images)
+## Downloading CTX images [¶](#Downloading-CTX-images-)
 
 -----
 
@@ -271,7 +271,7 @@ to download the data are:
 
 <span id="From-the-PDS-website"></span>
 
-### From the PDS website [¶](#From-the-PDS-website)
+### From the PDS website [¶](#From-the-PDS-website-)
 
 ![](attachments/download/1076/190px-CTXWebDownload.png)
 
@@ -285,7 +285,7 @@ of the Save As box.
 
 <span id="Use-ISIS3-edrget-Application"></span>
 
-### Use ISIS3 edrget Application [¶](#Use-ISIS3-edrget-Application)
+### Use ISIS3 edrget Application [¶](#Use-ISIS3-edrget-Application-)
 
 The ISIS3 application
 [**edrget**](http://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/edrget/edrget.html)
@@ -298,7 +298,7 @@ Example: downloading a CTX EDR prodct:
 
 <span id="Related-ISIS3-Applications"></span>
 
-### Related ISIS3 Applications [¶](#Related-ISIS3-Applications)
+### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-)
 
 See the following ISIS3 documentation for information about the
 applications you will need to use to perform this procedure:
@@ -308,7 +308,7 @@ applications you will need to use to perform this procedure:
 
 <span id="Importing-CTX-Data"></span>
 
-## Importing CTX Data [¶](#Importing-CTX-Data)
+## Importing CTX Data [¶](#Importing-CTX-Data-)
 
 -----
 
@@ -327,7 +327,7 @@ file)](CTXCubLabel) .
 
 <span id="Ingesting-CTX-EDR-image-into-ISIS3"></span>
 
-### Ingesting CTX EDR image into ISIS3 [¶](#Ingesting-CTX-EDR-image-into-ISIS3)
+### Ingesting CTX EDR image into ISIS3 [¶](#Ingesting-CTX-EDR-image-into-ISIS3-)
 
 The program used to convert CTX EDR files to ISIS3 cube files is
 [**mroctx2isis**](http://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/mroctx2isis/mroctx2isis.html)
@@ -344,7 +344,7 @@ parameters.
 
 <span id="Related-ISIS3-Applications-2"></span>
 
-### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-2)
+### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-2-)
 
 See the following ISIS3 documentation for information about the
 applications you will need to use to perform this procedure:
@@ -354,7 +354,7 @@ applications you will need to use to perform this procedure:
 
 <span id="Adding-SPICE"></span>
 
-## Adding SPICE [¶](#Adding-SPICE)
+## Adding SPICE [¶](#Adding-SPICE-)
 
 -----
 
@@ -382,7 +382,7 @@ with your input filename and no other parameters:
 
 <span id="Related-ISIS3-Applications-3"></span>
 
-### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-3)
+### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-3-)
 
 See the following ISIS3 documentation for information about the
 applications you will need to use to perform this procedure:
@@ -392,7 +392,7 @@ applications you will need to use to perform this procedure:
 
 <span id="Level-1-Processing"></span>
 
-## Level 1 Processing [¶](#Level-1-Processing)
+## Level 1 Processing [¶](#Level-1-Processing-)
 
 -----
 
@@ -412,7 +412,7 @@ process of generating a level 1 image involves:
 
 <span id="Overview-of-Radiometric-Calibration"></span>
 
-## Overview of Radiometric Calibration [¶](#Overview-of-Radiometric-Calibration)
+## Overview of Radiometric Calibration [¶](#Overview-of-Radiometric-Calibration-)
 
 -----
 
@@ -420,7 +420,7 @@ process of generating a level 1 image involves:
 
 <span id="Radiometric-Calibration-of-CTX-Data"></span>
 
-## Radiometric Calibration of CTX Data [¶](#Radiometric-Calibration-of-CTX-Data)
+## Radiometric Calibration of CTX Data [¶](#Radiometric-Calibration-of-CTX-Data-)
 
 -----
 
@@ -446,7 +446,7 @@ image.
 
 <span id="Related-ISIS3-Applications-4"></span>
 
-### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-4)
+### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-4-)
 
 See the following ISIS3 documentation for information about the
 applications you will need to use to perform this procedure:
@@ -456,7 +456,7 @@ applications you will need to use to perform this procedure:
 
 <span id="Overview-of-Noise-And-Artifacts"></span>
 
-## Overview of Noise And Artifacts [¶](#Overview-of-Noise-And-Artifacts)
+## Overview of Noise And Artifacts [¶](#Overview-of-Noise-And-Artifacts-)
 
 -----
 
@@ -464,7 +464,7 @@ applications you will need to use to perform this procedure:
 
 <span id="Removing-Vertical-Striping-Due-to-EvenOdd-Dectector-Readout"></span>
 
-## Removing Vertical Striping Due to Even/Odd Dectector Readout [¶](#Removing-Vertical-Striping-Due-to-EvenOdd-Dectector-Readout)
+## Removing Vertical Striping Due to Even/Odd Dectector Readout [¶](#Removing-Vertical-Striping-Due-to-EvenOdd-Dectector-Readout-)
 
 -----
 
@@ -473,13 +473,13 @@ ctxevenodd.**
 
 <span id="Overview-of-Map-Projecting-Images"></span>
 
-## Overview of Map Projecting Images [¶](#Overview-of-Map-Projecting-Images)
+## Overview of Map Projecting Images [¶](#Overview-of-Map-Projecting-Images-)
 
 -----
 
 <span id="The-Map-Template"></span>
 
-### The Map Template [¶](#The-Map-Template)
+### The Map Template [¶](#The-Map-Template-)
 
 In order to project an image to a specific map projection, you'll need
 to set up a list of parameters based on the projection you wish to use.
@@ -511,7 +511,7 @@ of an image of Mars to the sinusoidal projection:
 
 <span id="Projecting-the-Image"></span>
 
-### Projecting the Image [¶](#Projecting-the-Image)
+### Projecting the Image [¶](#Projecting-the-Image-)
 
 The
 [**cam2map**](http://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/cam2map/cam2map.html)

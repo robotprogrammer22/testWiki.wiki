@@ -10,35 +10,35 @@
 
 <span id="Understanding-Bit-Types"></span>
 
-# Understanding Bit Types [¶](#Understanding-Bit-Types)
+# Understanding Bit Types [¶](#Understanding-Bit-Types-)
 
-  - [Understanding Bit Types](#Understanding-Bit-Types)
-  - [Bit Type Basics](#Bit-Type-Basics)
-      -   - [Glossary & Review](#Glossary-amp-Review)
+  - [Understanding Bit Types](#Understanding-Bit-Types-)
+  - [Bit Type Basics](#Bit-Type-Basics-)
+      -   - [Glossary & Review](#Glossary--Review-)
     
       - [What's the bit type of my
-        image?](#Whats-the-bit-type-of-my-image)
+        image?](#Whats-the-bit-type-of-my-image-)
     
       - [How does the bit type affect my
-        file?](#How-does-the-bit-type-affect-my-file)
+        file?](#How-does-the-bit-type-affect-my-file-)
     
-      - [How big will my cube file be?](#How-big-will-my-cube-file-be)
+      - [How big will my cube file be?](#How-big-will-my-cube-file-be-)
         
           - [Image data size Calculator (THIS IS
-            MISSING)](#Image-data-size-Calculator-THIS-IS-MISSING)
+            MISSING)](#Image-data-size-Calculator-THIS-IS-MISSING-)
     
-      - [How do I set the bit type?](#How-do-I-set-the-bit-type)
+      - [How do I set the bit type?](#How-do-I-set-the-bit-type-)
         
           - [Increasing the Bit Type of a
-            Cube](#Increasing-the-Bit-Type-of-a-Cube)
+            Cube](#Increasing-the-Bit-Type-of-a-Cube-)
           - [Decreasing the Bit Type of a
-            Cube](#Decreasing-the-Bit-Type-of-a-Cube)
+            Cube](#Decreasing-the-Bit-Type-of-a-Cube-)
     
-      - [Tips](#Tips)
+      - [Tips](#Tips-)
 
 <span id="Bit-Type-Basics"></span>
 
-# Bit Type Basics [¶](#Bit-Type-Basics)
+# Bit Type Basics [¶](#Bit-Type-Basics-)
 
 -----
 
@@ -87,7 +87,7 @@ that can be represented also increases.
 
 <span id="Glossary-amp-Review"></span>
 
-### Glossary & Review [¶](#Glossary-amp-Review)
+### Glossary & Review [¶](#Glossary--Review-)
 
   - **Binary** : Refers to the base-2 numeral system. For an in depth
     discussion of the binary numeral system, see [this Wikipedia
@@ -107,7 +107,7 @@ that can be represented also increases.
 
 <span id="Whats-the-bit-type-of-my-image"></span>
 
-## What's the bit type of my image? [¶](#Whats-the-bit-type-of-my-image)
+## What's the bit type of my image? [¶](#Whats-the-bit-type-of-my-image-)
 
 -----
 
@@ -132,7 +132,7 @@ label highlighting the bit type.
 
 <span id="How-does-the-bit-type-affect-my-file"></span>
 
-## How does the bit type affect my file? [¶](#How-does-the-bit-type-affect-my-file)
+## How does the bit type affect my file? [¶](#How-does-the-bit-type-affect-my-file-)
 
 -----
 
@@ -153,7 +153,7 @@ by 100 lines:
 
 <span id="How-big-will-my-cube-file-be"></span>
 
-## How big will my cube file be? [¶](#How-big-will-my-cube-file-be)
+## How big will my cube file be? [¶](#How-big-will-my-cube-file-be-)
 
 -----
 
@@ -165,7 +165,7 @@ majority of the file size.
 
 <span id="Image-data-size-Calculator-THIS-IS-MISSING"></span>
 
-### Image data size Calculator (THIS IS MISSING) [¶](#Image-data-size-Calculator-THIS-IS-MISSING)
+### Image data size Calculator (THIS IS MISSING) [¶](#Image-data-size-Calculator-THIS-IS-MISSING-)
 
 <div id="isis-calculator" class="app-container">
 
@@ -173,7 +173,7 @@ majority of the file size.
 
 <span id="How-do-I-set-the-bit-type"></span>
 
-## How do I set the bit type? [¶](#How-do-I-set-the-bit-type)
+## How do I set the bit type? [¶](#How-do-I-set-the-bit-type-)
 
 -----
 
@@ -188,7 +188,7 @@ the bit type attribute for an output file.
 
 <span id="Increasing-the-Bit-Type-of-a-Cube"></span>
 
-### Increasing the Bit Type of a Cube [¶](#Increasing-the-Bit-Type-of-a-Cube)
+### Increasing the Bit Type of a Cube [¶](#Increasing-the-Bit-Type-of-a-Cube-)
 
 Increasing the bit type of a cube is a fairly straightforward matter
 because the range of data in a smaller bit type cube fits easily in the
@@ -217,7 +217,7 @@ Attributes dialog.
 
 <span id="Decreasing-the-Bit-Type-of-a-Cube"></span>
 
-### Decreasing the Bit Type of a Cube [¶](#Decreasing-the-Bit-Type-of-a-Cube)
+### Decreasing the Bit Type of a Cube [¶](#Decreasing-the-Bit-Type-of-a-Cube-)
 
 Decreasing the bit type of a cube is a bit trickier because the range of
 data in a larger bit type cube probably does not fit easily in the
@@ -281,7 +281,7 @@ stats produces:
 
 <span id="Tips"></span>
 
-## Tips [¶](#Tips)
+## Tips [¶](#Tips-)
 
   - Increasing the bit type of a cube will increase the file size.
   - When reducing the bit type, the original values may be stretched (or

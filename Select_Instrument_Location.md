@@ -10,7 +10,7 @@
 
 <span id="Select-Instrument-Location"></span>
 
-# Select Instrument Location [¶](#Select-Instrument-Location)
+# Select Instrument Location [¶](#Select-Instrument-Location-)
 
 ![](attachments/download/1077/670px-InstLocation.png)
 

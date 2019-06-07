@@ -10,7 +10,7 @@
 
 <span id="HiRISE"></span>
 
-# HiRISE [¶](#HiRISE)
+# HiRISE [¶](#HiRISE-)
 
 -----
 
@@ -18,7 +18,7 @@
 
 <span id="Instrument-Overview"></span>
 
-### Instrument Overview [¶](#Instrument-Overview)
+### Instrument Overview [¶](#Instrument-Overview-)
 
 HiRISE has acquired more than 20,000 images of the martian surface in
 unprecedented detail.
@@ -46,7 +46,7 @@ possible future landing sites.
 
 <span id="Technical-Details"></span>
 
-### Technical Details [¶](#Technical-Details)
+### Technical Details [¶](#Technical-Details-)
 
 This telescopic camera has a primary mirror diameter of 50 centimeters
 and a field of view of 1.15°. At its focal plane, the instrument holds
@@ -90,7 +90,7 @@ at the [University of Arizona](http://www.arizona.edu/) .
 
 <span id="References-amp-Related-Resources"></span>
 
-### References & Related Resources [¶](#References-amp-Related-Resources)
+### References & Related Resources [¶](#References--Related-Resources-)
 
   - [HiRISE instrument
     description](http://mars.jpl.nasa.gov/mro/mission/instruments/hirise/)

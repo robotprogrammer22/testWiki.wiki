@@ -10,7 +10,7 @@
 
 <span id="LIS"></span>
 
-# LIS [¶](#LIS)
+# LIS [¶](#LIS-)
 
 -----
 

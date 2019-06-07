@@ -10,66 +10,66 @@
 
 <span id="Working-with-Mars-Viking-Orbiter-Data"></span>
 
-# Working with Mars Viking Orbiter Data [¶](#Working-with-Mars-Viking-Orbiter-Data)
+# Working with Mars Viking Orbiter Data [¶](#Working-with-Mars-Viking-Orbiter-Data-)
 
   - [Working with Mars Viking Orbiter
-    Data](#Working-with-Mars-Viking-Orbiter-Data)
+    Data](#Working-with-Mars-Viking-Orbiter-Data-)
       - [About the Viking Mission to
-        Mars](#About-the-Viking-Mission-to-Mars)
+        Mars](#About-the-Viking-Mission-to-Mars-)
       - [Processing Viking Orbiter VIS
-        Data](#Processing-Viking-Orbiter-VIS-Data)
+        Data](#Processing-Viking-Orbiter-VIS-Data-)
       - [Level 0 Processing - Data
-        Ingestion](#Level-0-Processing-Data-Ingestion)
-      - [Acquiring Viking Orbiter Data](#Acquiring-Viking-Orbiter-Data)
+        Ingestion](#Level-0-Processing-Data-Ingestion-)
+      - [Acquiring Viking Orbiter Data](#Acquiring-Viking-Orbiter-Data-)
       - [Data Acquisition Tool: Planetary Image
-        Atlas](#Data-Acquisition-Tool-Planetary-Image-Atlas)
-          - [Browsing by Volume](#Browsing-by-Volume)
-          - [Related Resources](#Related-Resources)
+        Atlas](#Data-Acquisition-Tool-Planetary-Image-Atlas-)
+          - [Browsing by Volume](#Browsing-by-Volume-)
+          - [Related Resources](#Related-Resources-)
       - [Data Acquisition Tool: USGS Planetary GIS Web
-        Server](#Data-Acquisition-Tool-USGS-Planetary-GIS-Web-Server)
-          - [Related Resources](#Related-Resources-2)
-      - [Data Acquisition Tool: JMARS](#Data-Acquisition-Tool-JMARS)
-          - [Give it a Whirl\!](#Give-it-a-Whirl)
-          - [Resources](#Resources)
-      - [Importing Viking Orbiter Data](#Importing-Viking-Orbiter-Data)
+        Server](#Data-Acquisition-Tool-USGS-Planetary-GIS-Web-Server-)
+          - [Related Resources](#Related-Resources-2-)
+      - [Data Acquisition Tool: JMARS](#Data-Acquisition-Tool-JMARS-)
+          - [Give it a Whirl\!](#Give-it-a-Whirl-)
+          - [Resources](#Resources-)
+      - [Importing Viking Orbiter Data](#Importing-Viking-Orbiter-Data-)
           - [Using vik2isis to ingest VIS images into
-            ISIS3](#Using-vik2isis-to-ingest-VIS-images-into-ISIS3)
-      - [Viking VIS Problem Data](#Viking-VIS-Problem-Data)
-      - [Adding SPICE](#Adding-SPICE)
-          - [Related ISIS Applications](#Related-ISIS-Applications)
+            ISIS3](#Using-vik2isis-to-ingest-VIS-images-into-ISIS3-)
+      - [Viking VIS Problem Data](#Viking-VIS-Problem-Data-)
+      - [Adding SPICE](#Adding-SPICE-)
+          - [Related ISIS Applications](#Related-ISIS-Applications-)
       - [Level 1 Processing - Noise Removal and Radiometric
-        Calibration](#Level-1-Processing-Noise-Removal-and-Radiometric-Calibration)
+        Calibration](#Level-1-Processing-Noise-Removal-and-Radiometric-Calibration-)
       - [Overview of Noise And
-        Artifacts](#Overview-of-Noise-And-Artifacts)
-      - [Removing Salt Noise](#Removing-Salt-Noise)
-          - [Related ISIS3 Applications](#Related-ISIS3-Applications)
-      - [Removing Reseaus](#Removing-Reseaus)
-          - [Finding Reseaus with findrx](#Finding-Reseaus-with-findrx)
-          - [Removing Reseaus with remrx](#Removing-Reseaus-with-remrx)
-      - [Removing Pepper Noise](#Removing-Pepper-Noise)
-          - [Related ISIS3 Applications](#Related-ISIS3-Applications-2)
-      - [Remove Missing Track Noise](#Remove-Missing-Track-Noise)
+        Artifacts](#Overview-of-Noise-And-Artifacts-)
+      - [Removing Salt Noise](#Removing-Salt-Noise-)
+          - [Related ISIS3 Applications](#Related-ISIS3-Applications-)
+      - [Removing Reseaus](#Removing-Reseaus-)
+          - [Finding Reseaus with findrx](#Finding-Reseaus-with-findrx-)
+          - [Removing Reseaus with remrx](#Removing-Reseaus-with-remrx-)
+      - [Removing Pepper Noise](#Removing-Pepper-Noise-)
+          - [Related ISIS3 Applications](#Related-ISIS3-Applications-2-)
+      - [Remove Missing Track Noise](#Remove-Missing-Track-Noise-)
       - [Overview of Radiometric
-        Calibration](#Overview-of-Radiometric-Calibration)
+        Calibration](#Overview-of-Radiometric-Calibration-)
       - [Radiometric Calibration of Viking VIS
-        Data](#Radiometric-Calibration-of-Viking-VIS-Data)
-          - [Related ISIS3 Applications](#Related-ISIS3-Applications-3)
-      - [Level 2 Processing - Geometry](#Level-2-Processing-Geometry)
+        Data](#Radiometric-Calibration-of-Viking-VIS-Data-)
+          - [Related ISIS3 Applications](#Related-ISIS3-Applications-3-)
+      - [Level 2 Processing - Geometry](#Level-2-Processing-Geometry-)
       - [Level 3 Processing - Photometric
-        Correction](#Level-3-Processing-Photometric-Correction)
+        Correction](#Level-3-Processing-Photometric-Correction-)
       - [Level 4 Processing -
-        Mosaicking](#Level-4-Processing-Mosaicking)
-      - [Exporting ISIS3 Data](#Exporting-ISIS3-Data)
+        Mosaicking](#Level-4-Processing-Mosaicking-)
+      - [Exporting ISIS3 Data](#Exporting-ISIS3-Data-)
 
 <span id="About-the-Viking-Mission-to-Mars"></span>
 
-## [About the Viking Mission to Mars](Viking_Orbiter_Mission) [¶](#About-the-Viking-Mission-to-Mars)
+## [About the Viking Mission to Mars](Viking_Orbiter_Mission) [¶](#About-the-Viking-Mission-to-Mars-)
 
 -----
 
 <span id="Processing-Viking-Orbiter-VIS-Data"></span>
 
-## Processing Viking Orbiter VIS Data [¶](#Processing-Viking-Orbiter-VIS-Data)
+## Processing Viking Orbiter VIS Data [¶](#Processing-Viking-Orbiter-VIS-Data-)
 
 -----
 
@@ -95,7 +95,7 @@
 
 <span id="Level-0-Processing-Data-Ingestion"></span>
 
-## Level 0 Processing - Data Ingestion [¶](#Level-0-Processing-Data-Ingestion)
+## Level 0 Processing - Data Ingestion [¶](#Level-0-Processing-Data-Ingestion-)
 
 -----
 
@@ -109,7 +109,7 @@ for, allowing this process to run smoothly.
 
 <span id="Acquiring-Viking-Orbiter-Data"></span>
 
-## Acquiring Viking Orbiter Data [¶](#Acquiring-Viking-Orbiter-Data)
+## Acquiring Viking Orbiter Data [¶](#Acquiring-Viking-Orbiter-Data-)
 
 -----
 
@@ -135,7 +135,7 @@ images that were acquired for that area.
 
 <span id="Data-Acquisition-Tool-Planetary-Image-Atlas"></span>
 
-## Data Acquisition Tool: Planetary Image Atlas [¶](#Data-Acquisition-Tool-Planetary-Image-Atlas)
+## Data Acquisition Tool: Planetary Image Atlas [¶](#Data-Acquisition-Tool-Planetary-Image-Atlas-)
 
 -----
 
@@ -185,7 +185,7 @@ these search parameters are found: Quick Search and Geometry.
 
 <span id="Browsing-by-Volume"></span>
 
-### Browsing by Volume [¶](#Browsing-by-Volume)
+### Browsing by Volume [¶](#Browsing-by-Volume-)
 
 You can also go to the online data and Browse Online Data Volumes, which
 offers FTP access to the CDs (compact discs)used to archive and
@@ -201,7 +201,7 @@ download that image or download it using your browser.
 
 <span id="Related-Resources"></span>
 
-### Related Resources [¶](#Related-Resources)
+### Related Resources [¶](#Related-Resources-)
 
   - [Planetary Image Atlas](http://pds-imaging.jpl.nasa.gov/holdings/)
   - [Planetary Image Atlas Help
@@ -209,7 +209,7 @@ download that image or download it using your browser.
 
 <span id="Data-Acquisition-Tool-USGS-Planetary-GIS-Web-Server"></span>
 
-## Data Acquisition Tool: USGS Planetary GIS Web Server [¶](#Data-Acquisition-Tool-USGS-Planetary-GIS-Web-Server)
+## Data Acquisition Tool: USGS Planetary GIS Web Server [¶](#Data-Acquisition-Tool-USGS-Planetary-GIS-Web-Server-)
 
 -----
 
@@ -223,7 +223,7 @@ overlaps.
 
 <span id="Related-Resources-2"></span>
 
-### Related Resources [¶](#Related-Resources-2)
+### Related Resources [¶](#Related-Resources-2-)
 
   - [Mars Online Maps](http://webgis.wr.usgs.gov/pigwad/maps/mars.htm)
     page on the [The USGS Planetary GIS Web
@@ -231,7 +231,7 @@ overlaps.
 
 <span id="Data-Acquisition-Tool-JMARS"></span>
 
-## Data Acquisition Tool: JMARS [¶](#Data-Acquisition-Tool-JMARS)
+## Data Acquisition Tool: JMARS [¶](#Data-Acquisition-Tool-JMARS-)
 
 -----
 
@@ -247,7 +247,7 @@ Mars data. JMARS can be used to:
 
 <span id="Give-it-a-Whirl"></span>
 
-### Give it a Whirl\! [¶](#Give-it-a-Whirl)
+### Give it a Whirl\! [¶](#Give-it-a-Whirl-)
 
 If you have JMARS installed, launch it and log in. We'll run through a
 quick and easy exercise in displaying Viking footprints.
@@ -287,14 +287,14 @@ useful data layers to the display.
 
 <span id="Resources"></span>
 
-### Resources [¶](#Resources)
+### Resources [¶](#Resources-)
 
   - [Download JMARS](http://jmars.asu.edu/) (free, registration required
     to use JMARS' full functionality)
 
 <span id="Importing-Viking-Orbiter-Data"></span>
 
-## Importing Viking Orbiter Data [¶](#Importing-Viking-Orbiter-Data)
+## Importing Viking Orbiter Data [¶](#Importing-Viking-Orbiter-Data-)
 
 -----
 
@@ -311,7 +311,7 @@ Center](http://nssdc.gsfc.nasa.gov/cgi-bin/shop/web_store.cgi?category=viking&ca
 
 <span id="Using-vik2isis-to-ingest-VIS-images-into-ISIS3"></span>
 
-### Using vik2isis to ingest VIS images into ISIS3 [¶](#Using-vik2isis-to-ingest-VIS-images-into-ISIS3)
+### Using vik2isis to ingest VIS images into ISIS3 [¶](#Using-vik2isis-to-ingest-VIS-images-into-ISIS3-)
 
 The following examples show the use of
 [vik2isis](https://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/vik2isis/vik2isis.html)
@@ -328,7 +328,7 @@ the image.
 
 <span id="Viking-VIS-Problem-Data"></span>
 
-## Viking VIS Problem Data [¶](#Viking-VIS-Problem-Data)
+## Viking VIS Problem Data [¶](#Viking-VIS-Problem-Data-)
 
 -----
 
@@ -350,7 +350,7 @@ verses how much the image will degrade the final product.
 
 <span id="Adding-SPICE"></span>
 
-## Adding SPICE [¶](#Adding-SPICE)
+## Adding SPICE [¶](#Adding-SPICE-)
 
 -----
 
@@ -386,7 +386,7 @@ parameters:
 
 <span id="Related-ISIS-Applications"></span>
 
-### Related ISIS Applications [¶](#Related-ISIS-Applications)
+### Related ISIS Applications [¶](#Related-ISIS-Applications-)
 
 See the following ISIS documentation for information about the
 applications you will need to use to perform this procedure:
@@ -396,7 +396,7 @@ applications you will need to use to perform this procedure:
 
 <span id="Level-1-Processing-Noise-Removal-and-Radiometric-Calibration"></span>
 
-## Level 1 Processing - Noise Removal and Radiometric Calibration [¶](#Level-1-Processing-Noise-Removal-and-Radiometric-Calibration)
+## Level 1 Processing - Noise Removal and Radiometric Calibration [¶](#Level-1-Processing-Noise-Removal-and-Radiometric-Calibration-)
 
 -----
 
@@ -431,7 +431,7 @@ perfect radiometric properties.
 
 <span id="Overview-of-Noise-And-Artifacts"></span>
 
-## Overview of Noise And Artifacts [¶](#Overview-of-Noise-And-Artifacts)
+## Overview of Noise And Artifacts [¶](#Overview-of-Noise-And-Artifacts-)
 
 -----
 
@@ -439,7 +439,7 @@ perfect radiometric properties.
 
 <span id="Removing-Salt-Noise"></span>
 
-## Removing Salt Noise [¶](#Removing-Salt-Noise)
+## Removing Salt Noise [¶](#Removing-Salt-Noise-)
 
 -----
 
@@ -461,7 +461,7 @@ pixels with a valid value.
 
 <span id="Related-ISIS3-Applications"></span>
 
-### Related ISIS3 Applications [¶](#Related-ISIS3-Applications)
+### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-)
 
 See the following ISIS3 documentation for information about the
 applications you will need to use to perform this procedure:
@@ -487,7 +487,7 @@ applications you will need to use to perform this procedure:
 
 <span id="Removing-Reseaus"></span>
 
-## Removing Reseaus [¶](#Removing-Reseaus)
+## Removing Reseaus [¶](#Removing-Reseaus-)
 
 -----
 
@@ -522,7 +522,7 @@ find the reseaus, then **remrx** to remove them.
 
 <span id="Finding-Reseaus-with-findrx"></span>
 
-### Finding Reseaus with findrx [¶](#Finding-Reseaus-with-findrx)
+### Finding Reseaus with findrx [¶](#Finding-Reseaus-with-findrx-)
 
 [findrx](https://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/findrx/findrx.html)
 will read in a cube and refine the position of the reseau points based
@@ -541,7 +541,7 @@ on the command line.
 
 <span id="Removing-Reseaus-with-remrx"></span>
 
-### Removing Reseaus with remrx [¶](#Removing-Reseaus-with-remrx)
+### Removing Reseaus with remrx [¶](#Removing-Reseaus-with-remrx-)
 
 [remrx](https://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/remrx/remrx.html)
 removes reseaus from a Viking image. When you select a value for the
@@ -575,7 +575,7 @@ Guide](attachments/download/1068/Reseau_removal_sample_guide.png)
 
 <span id="Removing-Pepper-Noise"></span>
 
-## Removing Pepper Noise [¶](#Removing-Pepper-Noise)
+## Removing Pepper Noise [¶](#Removing-Pepper-Noise-)
 
 -----
 
@@ -587,7 +587,7 @@ noise from your Viking images.**
 
 <span id="Related-ISIS3-Applications-2"></span>
 
-### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-2)
+### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-2-)
 
 See the following ISIS3 documentation for information about the
 applications you will need to use to perform this procedure:
@@ -597,7 +597,7 @@ applications you will need to use to perform this procedure:
 
 <span id="Remove-Missing-Track-Noise"></span>
 
-## Remove Missing Track Noise [¶](#Remove-Missing-Track-Noise)
+## Remove Missing Track Noise [¶](#Remove-Missing-Track-Noise-)
 
 -----
 
@@ -646,7 +646,7 @@ Closeup](attachments/download/1069/Vikfixtrx_after_closeup.jpg)
 
 <span id="Overview-of-Radiometric-Calibration"></span>
 
-## Overview of Radiometric Calibration [¶](#Overview-of-Radiometric-Calibration)
+## Overview of Radiometric Calibration [¶](#Overview-of-Radiometric-Calibration-)
 
 -----
 
@@ -655,7 +655,7 @@ Calibration](Overview_of_Radiometric_Calibration)
 
 <span id="Radiometric-Calibration-of-Viking-VIS-Data"></span>
 
-## Radiometric Calibration of Viking VIS Data [¶](#Radiometric-Calibration-of-Viking-VIS-Data)
+## Radiometric Calibration of Viking VIS Data [¶](#Radiometric-Calibration-of-Viking-VIS-Data-)
 
 -----
 
@@ -682,7 +682,7 @@ where the pixel values represent reflectance.
 
 <span id="Related-ISIS3-Applications-3"></span>
 
-### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-3)
+### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-3-)
 
 See the following ISIS3 documentation for information about the
 applications you will need to use to perform this procedure:
@@ -694,7 +694,7 @@ applications you will need to use to perform this procedure:
 
 <span id="Level-2-Processing-Geometry"></span>
 
-## Level 2 Processing - Geometry [¶](#Level-2-Processing-Geometry)
+## Level 2 Processing - Geometry [¶](#Level-2-Processing-Geometry-)
 
 -----
 
@@ -710,7 +710,7 @@ recognizes the instrument and performs accordingly.
 
 <span id="Level-3-Processing-Photometric-Correction"></span>
 
-## Level 3 Processing - Photometric Correction [¶](#Level-3-Processing-Photometric-Correction)
+## Level 3 Processing - Photometric Correction [¶](#Level-3-Processing-Photometric-Correction-)
 
 -----
 
@@ -733,7 +733,7 @@ information: the **intrinsic properties of the surface materials** ,
 
 <span id="Level-4-Processing-Mosaicking"></span>
 
-## Level 4 Processing - Mosaicking [¶](#Level-4-Processing-Mosaicking)
+## Level 4 Processing - Mosaicking [¶](#Level-4-Processing-Mosaicking-)
 
 -----
 
@@ -755,7 +755,7 @@ the seams can be minimized.
 
 <span id="Exporting-ISIS3-Data"></span>
 
-## Exporting ISIS3 Data [¶](#Exporting-ISIS3-Data)
+## Exporting ISIS3 Data [¶](#Exporting-ISIS3-Data-)
 
 -----
 

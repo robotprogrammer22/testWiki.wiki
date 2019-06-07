@@ -10,7 +10,7 @@
 
 <span id="Digital-Number"></span>
 
-# Digital Number [¶](#Digital-Number)
+# Digital Number [¶](#Digital-Number-)
 
 -----
 

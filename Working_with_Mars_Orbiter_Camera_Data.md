@@ -10,67 +10,67 @@
 
 <span id="Working-with-Mars-Orbiter-Camera-Data"></span>
 
-# Working with Mars Orbiter Camera Data [¶](#Working-with-Mars-Orbiter-Camera-Data)
+# Working with Mars Orbiter Camera Data [¶](#Working-with-Mars-Orbiter-Camera-Data-)
 
 -----
 
   - [Working with Mars Orbiter Camera
-    Data](#Working-with-Mars-Orbiter-Camera-Data)
+    Data](#Working-with-Mars-Orbiter-Camera-Data-)
       - [The Mars Orbiter Camera
-        Instrument](#The-Mars-Orbiter-Camera-Instrument)
-          - [Related Resources](#Related-Resources)
-      - [Processing MOC Data Overview](#Processing-MOC-Data-Overview)
+        Instrument](#The-Mars-Orbiter-Camera-Instrument-)
+          - [Related Resources](#Related-Resources-)
+      - [Processing MOC Data Overview](#Processing-MOC-Data-Overview-)
       - [Level 0 Processing - Data
-        Ingestion](#Level-0-Processing-Data-Ingestion)
-          - [Acquiring MOC Data](#Acquiring-MOC-Data)
-              - [PDS Planetary Image Atlas](#PDS-Planetary-Image-Atlas)
+        Ingestion](#Level-0-Processing-Data-Ingestion-)
+          - [Acquiring MOC Data](#Acquiring-MOC-Data-)
+              - [PDS Planetary Image Atlas](#PDS-Planetary-Image-Atlas-)
               - [USGS/PDS Mars Orbiter Camera Image
-                Collection](#USGSPDS-Mars-Orbiter-Camera-Image-Collection)
+                Collection](#USGSPDS-Mars-Orbiter-Camera-Image-Collection-)
               - [ASU JMARS Geographic Information
-                System](#ASU-JMARS-Geographic-Information-System)
-              - [Related Resources](#Related-Resources-2)
+                System](#ASU-JMARS-Geographic-Information-System-)
+              - [Related Resources](#Related-Resources-2-)
           - [Data Acquisition Tool: Planetary Image
-            Atlas](#Data-Acquisition-Tool-Planetary-Image-Atlas)
-              - [Search](#Search)
-              - [Browsing by Volume](#Browsing-by-Volume)
+            Atlas](#Data-Acquisition-Tool-Planetary-Image-Atlas-)
+              - [Search](#Search-)
+              - [Browsing by Volume](#Browsing-by-Volume-)
           - [Data Acquisition Tool: USGS/PDS MOC Image
-            Collection](#Data-Acquisition-Tool-USGSPDS-MOC-Image-Collection)
-              - [Web Graphical Access](#Web-Graphical-Access)
-              - [Browsing via FTP](#Browsing-via-FTP)
-          - [Data Acquisition Tool: JMARS](#Data-Acquisition-Tool-JMARS)
-          - [Give it a Whirl\!](#Give-it-a-Whirl)
-          - [Importing MOC Data](#Importing-MOC-Data)
+            Collection](#Data-Acquisition-Tool-USGSPDS-MOC-Image-Collection-)
+              - [Web Graphical Access](#Web-Graphical-Access-)
+              - [Browsing via FTP](#Browsing-via-FTP-)
+          - [Data Acquisition Tool: JMARS](#Data-Acquisition-Tool-JMARS-)
+          - [Give it a Whirl\!](#Give-it-a-Whirl-)
+          - [Importing MOC Data](#Importing-MOC-Data-)
           - [Using moc2isis to ingest MOC images into
-            ISIS3](#Using-moc2isis-to-ingest-MOC-images-into-ISIS3)
-              - [Decompressing MOC Images](#Decompressing-MOC-Images)
-          - [MOC Problem Data](#MOC-Problem-Data)
+            ISIS3](#Using-moc2isis-to-ingest-MOC-images-into-ISIS3-)
+              - [Decompressing MOC Images](#Decompressing-MOC-Images-)
+          - [MOC Problem Data](#MOC-Problem-Data-)
       - [Level 1 Processing - Noise Removal and Radiometric
-        Calibration](#Level-1-Processing-Noise-Removal-and-Radiometric-Calibration)
+        Calibration](#Level-1-Processing-Noise-Removal-and-Radiometric-Calibration-)
           - [Radiometric Calibration of MOC
-            Data](#Radiometric-Calibration-of-MOC-Data)
+            Data](#Radiometric-Calibration-of-MOC-Data-)
           - [Noise Removal: MOC Wide Angle Versus Narrow
-            Angle](#Noise-Removal-MOC-Wide-Angle-Versus-Narrow-Angle)
+            Angle](#Noise-Removal-MOC-Wide-Angle-Versus-Narrow-Angle-)
               - [50-pixel Noise Spike (MOC Narrow
-                Angle)](#50-pixel-Noise-Spike-MOC-Narrow-Angle)
+                Angle)](#50-pixel-Noise-Spike-MOC-Narrow-Angle-)
               - [Related ISIS3
-                Applications](#Related-ISIS3-Applications)
+                Applications](#Related-ISIS3-Applications-)
               - [About Crosstrack Summing
-                Modes](#About-Crosstrack-Summing-Modes)
+                Modes](#About-Crosstrack-Summing-Modes-)
               - [Even-Odd Noise Removal (MOC Narrow and Wide
-                Angle)](#Even-Odd-Noise-Removal-MOC-Narrow-and-Wide-Angle)
+                Angle)](#Even-Odd-Noise-Removal-MOC-Narrow-and-Wide-Angle-)
               - [Gap Noise Removal (MOC Wide
-                Angle)](#Gap-Noise-Removal-MOC-Wide-Angle)
-      - [Level 2 Processing - Geometry](#Level-2-Processing-Geometry)
+                Angle)](#Gap-Noise-Removal-MOC-Wide-Angle-)
+      - [Level 2 Processing - Geometry](#Level-2-Processing-Geometry-)
       - [Level 3 Processing - Photometric
-        Correction](#Level-3-Processing-Photometric-Correction)
+        Correction](#Level-3-Processing-Photometric-Correction-)
       - [Level 4 Processing -
-        Mosaicking](#Level-4-Processing-Mosaicking)
-      - [Exporting ISIS3 Data](#Exporting-ISIS3-Data)
-      - [Staying Organized](#Staying-Organized)
+        Mosaicking](#Level-4-Processing-Mosaicking-)
+      - [Exporting ISIS3 Data](#Exporting-ISIS3-Data-)
+      - [Staying Organized](#Staying-Organized-)
 
 <span id="The-Mars-Orbiter-Camera-Instrument"></span>
 
-## The Mars Orbiter Camera Instrument [¶](#The-Mars-Orbiter-Camera-Instrument)
+## The Mars Orbiter Camera Instrument [¶](#The-Mars-Orbiter-Camera-Instrument-)
 
 -----
 
@@ -138,7 +138,7 @@ Collection](http://mars.jpl.nasa.gov/mgs/sci/CDsampler/document/volinfo.htm)
 
 <span id="Related-Resources"></span>
 
-### Related Resources [¶](#Related-Resources)
+### Related Resources [¶](#Related-Resources-)
 
   - [MOC
     specification](http://mars.jpl.nasa.gov/mgs/sci/CDsampler/document/volinfo.htm#4.1%20Mars%20Orbiter%20Camera%20MOC)
@@ -151,7 +151,7 @@ Collection](http://mars.jpl.nasa.gov/mgs/sci/CDsampler/document/volinfo.htm)
 
 <span id="Processing-MOC-Data-Overview"></span>
 
-## Processing MOC Data Overview [¶](#Processing-MOC-Data-Overview)
+## Processing MOC Data Overview [¶](#Processing-MOC-Data-Overview-)
 
 -----
 
@@ -175,7 +175,7 @@ Collection](http://mars.jpl.nasa.gov/mgs/sci/CDsampler/document/volinfo.htm)
 
 <span id="Level-0-Processing-Data-Ingestion"></span>
 
-## Level 0 Processing - Data Ingestion [¶](#Level-0-Processing-Data-Ingestion)
+## Level 0 Processing - Data Ingestion [¶](#Level-0-Processing-Data-Ingestion-)
 
 -----
 
@@ -187,14 +187,14 @@ and place necessary information into the labels of the image.
 
 <span id="Acquiring-MOC-Data"></span>
 
-### Acquiring MOC Data [¶](#Acquiring-MOC-Data)
+### Acquiring MOC Data [¶](#Acquiring-MOC-Data-)
 
 There are numerous online resources and desktop tools for searching for
 and acquiring Mars Global Surveyor Mars Orbiter Camera image data.
 
 <span id="PDS-Planetary-Image-Atlas"></span>
 
-#### PDS Planetary Image Atlas [¶](#PDS-Planetary-Image-Atlas)
+#### PDS Planetary Image Atlas [¶](#PDS-Planetary-Image-Atlas-)
 
 The Planetary Data System (PDS) [Planetary Image
 Atlas](http://pdsimg.jpl.nasa.gov/Missions/) , hosted by the Jet
@@ -205,7 +205,7 @@ search feature.
 
 <span id="USGSPDS-Mars-Orbiter-Camera-Image-Collection"></span>
 
-#### USGS/PDS Mars Orbiter Camera Image Collection [¶](#USGSPDS-Mars-Orbiter-Camera-Image-Collection)
+#### USGS/PDS Mars Orbiter Camera Image Collection [¶](#USGSPDS-Mars-Orbiter-Camera-Image-Collection-)
 
 Our [PDS MGS MOC Image Collection](http://ida.wr.usgs.gov/) offers a
 additional search tools, such as [Web Graphical
@@ -214,7 +214,7 @@ locate data by navigating an image map of Mars.
 
 <span id="ASU-JMARS-Geographic-Information-System"></span>
 
-#### ASU JMARS Geographic Information System [¶](#ASU-JMARS-Geographic-Information-System)
+#### ASU JMARS Geographic Information System [¶](#ASU-JMARS-Geographic-Information-System-)
 
 The [JMARS Geographic Information System (GIS)](http://jmars.asu.edu/) ,
 offered by the Arizona State University's Mars Spaceflight Facility is a
@@ -222,7 +222,7 @@ useful desktop tool for searching for and viewing MOC images.
 
 <span id="Related-Resources-2"></span>
 
-#### Related Resources [¶](#Related-Resources-2)
+#### Related Resources [¶](#Related-Resources-2-)
 
   - [Planetary Image Atlas](http://pds-imaging.jpl.nasa.gov/holdings/)
   - [USGS/PDS MGS MOC Image Collection](http://ida.wr.usgs.gov/)
@@ -230,7 +230,7 @@ useful desktop tool for searching for and viewing MOC images.
 
 <span id="Data-Acquisition-Tool-Planetary-Image-Atlas"></span>
 
-### Data Acquisition Tool: Planetary Image Atlas [¶](#Data-Acquisition-Tool-Planetary-Image-Atlas)
+### Data Acquisition Tool: Planetary Image Atlas [¶](#Data-Acquisition-Tool-Planetary-Image-Atlas-)
 
 The Planetary Data System (PDS) Imaging Node houses data from several
 planetary missions, and offers a variety of methods for accessing their
@@ -239,7 +239,7 @@ Mars Orbiter Camera (MGS MOC) data.
 
 <span id="Search"></span>
 
-#### Search [¶](#Search)
+#### Search [¶](#Search-)
 
 The PDS [Planetary Image
 Atlas](http://pds-imaging.jpl.nasa.gov/holdings/) provides a Product
@@ -287,7 +287,7 @@ these search parameters are found: *Quick Search* and *Instrument* .
 
 <span id="Browsing-by-Volume"></span>
 
-#### Browsing by Volume [¶](#Browsing-by-Volume)
+#### Browsing by Volume [¶](#Browsing-by-Volume-)
 
 You can also go to the online data and Browse Online Data Volumes, which
 offers FTP access to the CDs (compact discs) used to archive and
@@ -303,7 +303,7 @@ that image or download it using your browser.
 
 <span id="Data-Acquisition-Tool-USGSPDS-MOC-Image-Collection"></span>
 
-### Data Acquisition Tool: USGS/PDS MOC Image Collection [¶](#Data-Acquisition-Tool-USGSPDS-MOC-Image-Collection)
+### Data Acquisition Tool: USGS/PDS MOC Image Collection [¶](#Data-Acquisition-Tool-USGSPDS-MOC-Image-Collection-)
 
 The Planetary Data System(PDS) Imaging Node houses all the released MOC
 data. The data can be accessed via the [USGS/PDS Mars Global Surveyor
@@ -316,7 +316,7 @@ a list of images.
 
 <span id="Web-Graphical-Access"></span>
 
-#### Web Graphical Access [¶](#Web-Graphical-Access)
+#### Web Graphical Access [¶](#Web-Graphical-Access-)
 
 This interactive page allows the user to select a 15 degree by 15 degree
 area of interest. The page displays the different types of data products
@@ -363,7 +363,7 @@ in a new browser window.
 
 <span id="Browsing-via-FTP"></span>
 
-#### Browsing via FTP [¶](#Browsing-via-FTP)
+#### Browsing via FTP [¶](#Browsing-via-FTP-)
 
 In order to use the ftp access, you must already know which image you
 will be working with, and which CD volume the image is archived on. For
@@ -387,7 +387,7 @@ Collection](http://ida.wr.usgs.gov) web site in a new browser window.
 
 <span id="Data-Acquisition-Tool-JMARS"></span>
 
-### Data Acquisition Tool: JMARS [¶](#Data-Acquisition-Tool-JMARS)
+### Data Acquisition Tool: JMARS [¶](#Data-Acquisition-Tool-JMARS-)
 
 JMARS is a useful Geographic Information System (GIS) tool to evaluate
 MOC images that cover an area of interest before the images are
@@ -417,7 +417,7 @@ data. JMARS can be used to:
 
 <span id="Give-it-a-Whirl"></span>
 
-### Give it a Whirl\! [¶](#Give-it-a-Whirl)
+### Give it a Whirl\! [¶](#Give-it-a-Whirl-)
 
 If you have JMARS installed, launch it and log in. We'll run through a
 quick and easy exercise in displaying MOC Narrow Angle footprints.
@@ -452,7 +452,7 @@ Related Resources
 
 <span id="Importing-MOC-Data"></span>
 
-### Importing MOC Data [¶](#Importing-MOC-Data)
+### Importing MOC Data [¶](#Importing-MOC-Data-)
 
 The **Standard Decompressed Data Products** , which have an .img
 extension and are in PDS image format, can be ingested directly into
@@ -462,7 +462,7 @@ into ISIS3.
 
 <span id="Using-moc2isis-to-ingest-MOC-images-into-ISIS3"></span>
 
-### Using moc2isis to ingest MOC images into ISIS3 [¶](#Using-moc2isis-to-ingest-MOC-images-into-ISIS3)
+### Using moc2isis to ingest MOC images into ISIS3 [¶](#Using-moc2isis-to-ingest-MOC-images-into-ISIS3-)
 
 The following examples show the use of
 [**moc2isis**](https://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/moc2isis/moc2isis.html)
@@ -500,7 +500,7 @@ decompressing the image.
 
 <span id="Decompressing-MOC-Images"></span>
 
-#### Decompressing MOC Images [¶](#Decompressing-MOC-Images)
+#### Decompressing MOC Images [¶](#Decompressing-MOC-Images-)
 
 If you'd like to decompress the MOC image outside of the ISIS3
 **moc2isis** application, use the **mocuncompress** application.
@@ -528,7 +528,7 @@ simply run **moc2isis** on the uncompressed file. For example:
 
 <span id="MOC-Problem-Data"></span>
 
-### MOC Problem Data [¶](#MOC-Problem-Data)
+### MOC Problem Data [¶](#MOC-Problem-Data-)
 
 Many of the problems with the MGS MOC data sets are due to either
 transmission errors or environmental conditions that existed when the
@@ -557,7 +557,7 @@ Refer to: ( [Adding SPICE](Adding_SPICE) )
 
 <span id="Level-1-Processing-Noise-Removal-and-Radiometric-Calibration"></span>
 
-## Level 1 Processing - Noise Removal and Radiometric Calibration [¶](#Level-1-Processing-Noise-Removal-and-Radiometric-Calibration)
+## Level 1 Processing - Noise Removal and Radiometric Calibration [¶](#Level-1-Processing-Noise-Removal-and-Radiometric-Calibration-)
 
 -----
 
@@ -574,7 +574,7 @@ Calibration](Overview_of_Radiometric_Calibration) )
 
 <span id="Radiometric-Calibration-of-MOC-Data"></span>
 
-### Radiometric Calibration of MOC Data [¶](#Radiometric-Calibration-of-MOC-Data)
+### Radiometric Calibration of MOC Data [¶](#Radiometric-Calibration-of-MOC-Data-)
 
 The radiometric calibration application moccal corrects an image so the
 output resembles an "ideal" grayscale image where the digital numbers
@@ -618,7 +618,7 @@ reflected radiation and the amount of incident radiation ).
 
 <span id="Noise-Removal-MOC-Wide-Angle-Versus-Narrow-Angle"></span>
 
-### Noise Removal: MOC Wide Angle Versus Narrow Angle [¶](#Noise-Removal-MOC-Wide-Angle-Versus-Narrow-Angle)
+### Noise Removal: MOC Wide Angle Versus Narrow Angle [¶](#Noise-Removal-MOC-Wide-Angle-Versus-Narrow-Angle-)
 
 (Refer to: [Overview of Noise And
 Artifacts](Overview_of_Noise_And_Artifacts)
@@ -637,7 +637,7 @@ continue with projecting the image to a map projection.
 
 <span id="50-pixel-Noise-Spike-MOC-Narrow-Angle"></span>
 
-#### 50-pixel Noise Spike (MOC Narrow Angle) [¶](#50-pixel-Noise-Spike-MOC-Narrow-Angle)
+#### 50-pixel Noise Spike (MOC Narrow Angle) [¶](#50-pixel-Noise-Spike-MOC-Narrow-Angle-)
 
 The images acquired by MOC Narrow Angle (NA) when the camera was in
 **crosstrack summing mode 1** contain a noise spike pattern every 50
@@ -678,7 +678,7 @@ mocnoise50 program.
 
 <span id="Related-ISIS3-Applications"></span>
 
-#### Related ISIS3 Applications [¶](#Related-ISIS3-Applications)
+#### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-)
 
 See the following ISIS3 documentation for information about the
 applications you will need to use to perform this procedure:
@@ -691,7 +691,7 @@ applications you will need to use to perform this procedure:
 
 <span id="About-Crosstrack-Summing-Modes"></span>
 
-#### About Crosstrack Summing Modes [¶](#About-Crosstrack-Summing-Modes)
+#### About Crosstrack Summing Modes [¶](#About-Crosstrack-Summing-Modes-)
 
 There are special **summing modes** that are utilized on-board the
 spacecraft to average detector pixels to combine them into a single
@@ -702,7 +702,7 @@ and averaged to result in the pixel values stored in the raw file.
 
 <span id="Even-Odd-Noise-Removal-MOC-Narrow-and-Wide-Angle"></span>
 
-#### Even-Odd Noise Removal (MOC Narrow and Wide Angle) [¶](#Even-Odd-Noise-Removal-MOC-Narrow-and-Wide-Angle)
+#### Even-Odd Noise Removal (MOC Narrow and Wide Angle) [¶](#Even-Odd-Noise-Removal-MOC-Narrow-and-Wide-Angle-)
 
 The Narrow Angle (NA) and Wide Angle (WA) images contain a noise pattern
 across even and odd pixels whenever the cameras were in crosstrack
@@ -757,7 +757,7 @@ mocevenodd program.
 
 <span id="Gap-Noise-Removal-MOC-Wide-Angle"></span>
 
-#### Gap Noise Removal (MOC Wide Angle) [¶](#Gap-Noise-Removal-MOC-Wide-Angle)
+#### Gap Noise Removal (MOC Wide Angle) [¶](#Gap-Noise-Removal-MOC-Wide-Angle-)
 
 The Wide Angle camera that acquired images in the blue filter contains a
 gap at detector 371. This gap can be filled in with the average of
@@ -781,7 +781,7 @@ Or… if MOC\_WA / CrosstrackSumming not equal 1:
 
 <span id="Level-2-Processing-Geometry"></span>
 
-## Level 2 Processing - Geometry [¶](#Level-2-Processing-Geometry)
+## Level 2 Processing - Geometry [¶](#Level-2-Processing-Geometry-)
 
 -----
 
@@ -806,7 +806,7 @@ Images](Overview_of_Map_Projecting_Images) )
 
 <span id="Level-3-Processing-Photometric-Correction"></span>
 
-## Level 3 Processing - Photometric Correction [¶](#Level-3-Processing-Photometric-Correction)
+## Level 3 Processing - Photometric Correction [¶](#Level-3-Processing-Photometric-Correction-)
 
 -----
 
@@ -829,7 +829,7 @@ topography of the surface* .
 
 <span id="Level-4-Processing-Mosaicking"></span>
 
-## Level 4 Processing - Mosaicking [¶](#Level-4-Processing-Mosaicking)
+## Level 4 Processing - Mosaicking [¶](#Level-4-Processing-Mosaicking-)
 
 -----
 
@@ -850,7 +850,7 @@ the seams can be minimized.
 
 <span id="Exporting-ISIS3-Data"></span>
 
-## Exporting ISIS3 Data [¶](#Exporting-ISIS3-Data)
+## Exporting ISIS3 Data [¶](#Exporting-ISIS3-Data-)
 
 -----
 
@@ -858,7 +858,7 @@ the seams can be minimized.
 
 <span id="Staying-Organized"></span>
 
-## Staying Organized [¶](#Staying-Organized)
+## Staying Organized [¶](#Staying-Organized-)
 
 The recommended filename convention at various phases of processing for
 level0, and level1 file are as follows:

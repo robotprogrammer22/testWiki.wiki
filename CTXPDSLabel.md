@@ -10,7 +10,7 @@
 
 <span id="CTX-PDS-Label"></span>
 
-# CTX PDS Label [¶](#CTX-PDS-Label)
+# CTX PDS Label [¶](#CTX-PDS-Label-)
 
     FILE_NAME = "P01_001472_1747_XI_05S146W.IMG"
     RECORD_TYPE = FIXED_LENGTH

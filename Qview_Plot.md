@@ -10,13 +10,13 @@
 
 <span id="Qview-Plot"></span>
 
-# Qview Plot [¶](#Qview-Plot)
+# Qview Plot [¶](#Qview-Plot-)
 
 -----
 
 <span id="Load-and-display-a-Multi-Band-Cube"></span>
 
-## Load and display a Multi-Band Cube [¶](#Load-and-display-a-Multi-Band-Cube)
+## Load and display a Multi-Band Cube [¶](#Load-and-display-a-Multi-Band-Cube-)
 
   - Qview will load an entire multi-band cube into memory.  
 

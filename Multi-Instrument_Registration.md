@@ -10,26 +10,26 @@
 
 <span id="Multi-Instrument-Registration"></span>
 
-# Multi-Instrument Registration [¶](#Multi-Instrument-Registration)
+# Multi-Instrument Registration [¶](#Multi-Instrument-Registration-)
 
 -----
 
-  - [Multi-Instrument Registration](#Multi-Instrument-Registration)
-      - [Reasons for merging datasets](#Reasons-for-merging-datasets)
-      - [Choosing the "truth"](#Choosing-the-truth)
-          - [Registration Tools](#Registration-Tools)
-          - [Initial Datasets](#Initial-Datasets)
+  - [Multi-Instrument Registration](#Multi-Instrument-Registration-)
+      - [Reasons for merging datasets](#Reasons-for-merging-datasets-)
+      - [Choosing the "truth"](#Choosing-the-truth-)
+          - [Registration Tools](#Registration-Tools-)
+          - [Initial Datasets](#Initial-Datasets-)
       - [Merging THEMIS / CTX / HiRISE (controlled to
-        MOLA)](#Merging-THEMIS-CTX-HiRISE-controlled-to-MOLA)
-          - [Controlling THEMIS to MOLA](#Controlling-THEMIS-to-MOLA)
-          - [Controlling CTX to THEMIS](#Controlling-CTX-to-THEMIS)
-          - [Controlling HiRISE to CTX](#Controlling-HiRISE-to-CTX)
-      - [Projecting all](#Projecting-all)
-      - [Problems and Issues](#Problems-and-Issues)
+        MOLA)](#Merging-THEMIS-CTX-HiRISE-controlled-to-MOLA-)
+          - [Controlling THEMIS to MOLA](#Controlling-THEMIS-to-MOLA-)
+          - [Controlling CTX to THEMIS](#Controlling-CTX-to-THEMIS-)
+          - [Controlling HiRISE to CTX](#Controlling-HiRISE-to-CTX-)
+      - [Projecting all](#Projecting-all-)
+      - [Problems and Issues](#Problems-and-Issues-)
 
 <span id="Reasons-for-merging-datasets"></span>
 
-## Reasons for merging datasets [¶](#Reasons-for-merging-datasets)
+## Reasons for merging datasets [¶](#Reasons-for-merging-datasets-)
 
 -----
 
@@ -45,7 +45,7 @@ List of useful reasons:
 
 <span id="Choosing-the-truth"></span>
 
-## Choosing the "truth" [¶](#Choosing-the-truth)
+## Choosing the "truth" [¶](#Choosing-the-truth-)
 
 -----
 
@@ -85,7 +85,7 @@ to bring MOLA into the local ground area will help.
 
 <span id="Registration-Tools"></span>
 
-### Registration Tools [¶](#Registration-Tools)
+### Registration Tools [¶](#Registration-Tools-)
 
 [**deltack**](http://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/deltack/deltack.html)
 
@@ -100,7 +100,7 @@ to bring MOLA into the local ground area will help.
 
 <span id="Initial-Datasets"></span>
 
-### Initial Datasets [¶](#Initial-Datasets)
+### Initial Datasets [¶](#Initial-Datasets-)
 
 Start with Experiment Data Records (EDRs) if possible to ensure
 consistency among the datasets for SPICE and mapping parameters such as
@@ -108,13 +108,13 @@ planetocentric vs planetographic and positive longitude east vs west.
 
 <span id="Merging-THEMIS-CTX-HiRISE-controlled-to-MOLA"></span>
 
-## Merging THEMIS / CTX / HiRISE (controlled to MOLA) [¶](#Merging-THEMIS-CTX-HiRISE-controlled-to-MOLA)
+## Merging THEMIS / CTX / HiRISE (controlled to MOLA) [¶](#Merging-THEMIS-CTX-HiRISE-controlled-to-MOLA-)
 
 -----
 
 <span id="Controlling-THEMIS-to-MOLA"></span>
 
-### Controlling THEMIS to MOLA [¶](#Controlling-THEMIS-to-MOLA)
+### Controlling THEMIS to MOLA [¶](#Controlling-THEMIS-to-MOLA-)
 
 Start with the lowest resolution dataset, which in this case is THEMIS.
 Pick a matching point between THEMIS and MOLA using qview. (Hint: It is
@@ -129,7 +129,7 @@ This will update the themis pointing to the MOLA.
 
 <span id="Controlling-CTX-to-THEMIS"></span>
 
-### Controlling CTX to THEMIS [¶](#Controlling-CTX-to-THEMIS)
+### Controlling CTX to THEMIS [¶](#Controlling-CTX-to-THEMIS-)
 
 Next, control the CTX image to the THEMIS image by picking a match point
 the same as was done between the MOLA and THEMIS. Use the THEMIS image
@@ -141,7 +141,7 @@ that has the updated pointing (after
 
 <span id="Controlling-HiRISE-to-CTX"></span>
 
-### Controlling HiRISE to CTX [¶](#Controlling-HiRISE-to-CTX)
+### Controlling HiRISE to CTX [¶](#Controlling-HiRISE-to-CTX-)
 
 | ![](attachments/download/932/Ctx_hirise_blink.gif) |
 | -------------------------------------------------- |
@@ -206,7 +206,7 @@ See Also:
 
 <span id="Projecting-all"></span>
 
-## Projecting all [¶](#Projecting-all)
+## Projecting all [¶](#Projecting-all-)
 
 -----
 
@@ -232,7 +232,7 @@ Projections](Learning_About_Map_Projections)
 
 <span id="Problems-and-Issues"></span>
 
-## Problems and Issues [¶](#Problems-and-Issues)
+## Problems and Issues [¶](#Problems-and-Issues-)
 
 -----
 

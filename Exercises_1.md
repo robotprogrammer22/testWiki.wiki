@@ -10,36 +10,36 @@
 
 <span id="Exercises-1"></span>
 
-# Exercises 1 [¶](#Exercises-1)
+# Exercises 1 [¶](#Exercises-1-)
 
 -----
 
 The purpose behind these exercises is to help programmers become
 familiar with the ISIS3 environment, the ISIS3 API, and ISIS3 standards.
 
-  - [Exercises 1](#Exercises-1)
-      - [Before We Start](#Before-We-Start)
-      - [Setup](#Setup)
+  - [Exercises 1](#Exercises-1-)
+      - [Before We Start](#Before-We-Start-)
+      - [Setup](#Setup-)
       - [Task 1 - Get Familiar with
-        ISIS3](#Task-1-Get-Familiar-with-ISIS3)
+        ISIS3](#Task-1-Get-Familiar-with-ISIS3-)
       - [Task 2 - Examine the ISIS3 mirror Application and Modify
-        it](#Task-2-Examine-the-ISIS3-mirror-Application-and-Modify-it)
+        it](#Task-2-Examine-the-ISIS3-mirror-Application-and-Modify-it-)
       - [Task 3 - Modify the mirror
-        Application](#Task-3-Modify-the-mirror-Application)
+        Application](#Task-3-Modify-the-mirror-Application-)
       - [Task 4 - Add a Parameter to the mirror
-        Application](#Task-4-Add-a-Parameter-to-the-mirror-Application)
+        Application](#Task-4-Add-a-Parameter-to-the-mirror-Application-)
       - [Task 5 - Allow User to Decide if Alternating Lines or Samples
         are Set to 0 or
-        NULL](#Task-5-Allow-User-to-Decide-if-Alternating-Lines-or-Samples-are-Set-to-0-or-NULL)
+        NULL](#Task-5-Allow-User-to-Decide-if-Alternating-Lines-or-Sles-are-Set-to-0-or-NULL-)
       - [Task 6 - Provide Information to the
-        User](#Task-6-Provide-Information-to-the-User)
+        User](#Task-6-Provide-Information-to-the-User-)
       - [Task 7 - Modify the Cube
-        Labels](#Task-7-Modify-the-Cube-Labels)
-      - [Task 8 - Create Documentation](#Task-8-Create-Documentation)
+        Labels](#Task-7-Modify-the-Cube-Labels-)
+      - [Task 8 - Create Documentation](#Task-8-Create-Documentation-)
 
 <span id="Before-We-Start"></span>
 
-## Before We Start [¶](#Before-We-Start)
+## Before We Start [¶](#Before-We-Start-)
 
 -----
 
@@ -55,7 +55,7 @@ uncompress this image). This image is 1024x1024 with 7 bands and it has
 
 <span id="Setup"></span>
 
-## Setup [¶](#Setup)
+## Setup [¶](#Setup-)
 
 -----
 
@@ -92,7 +92,7 @@ Verify your ISIS3 environment is working by examining the test cube
 
 <span id="Task-1-Get-Familiar-with-ISIS3"></span>
 
-## Task 1 - Get Familiar with ISIS3 [¶](#Task-1-Get-Familiar-with-ISIS3)
+## Task 1 - Get Familiar with ISIS3 [¶](#Task-1-Get-Familiar-with-ISIS3-)
 
 -----
 
@@ -124,7 +124,7 @@ How would you specify the string "Hello World" for a parameter named
 
 <span id="Task-2-Examine-the-ISIS3-mirror-Application-and-Modify-it"></span>
 
-## Task 2 - Examine the ISIS3 **mirror** Application and Modify it [¶](#Task-2-Examine-the-ISIS3-mirror-Application-and-Modify-it)
+## Task 2 - Examine the ISIS3 **mirror** Application and Modify it [¶](#Task-2-Examine-the-ISIS3-mirror-Application-and-Modify-it-)
 
 -----
 
@@ -143,7 +143,7 @@ How would you specify the string "Hello World" for a parameter named
 
 <span id="Task-3-Modify-the-mirror-Application"></span>
 
-## Task 3 - Modify the **mirror** Application [¶](#Task-3-Modify-the-mirror-Application)
+## Task 3 - Modify the **mirror** Application [¶](#Task-3-Modify-the-mirror-Application-)
 
 -----
 
@@ -155,7 +155,7 @@ How would you specify the string "Hello World" for a parameter named
 
 <span id="Task-4-Add-a-Parameter-to-the-mirror-Application"></span>
 
-## Task 4 - Add a Parameter to the **mirror** Application [¶](#Task-4-Add-a-Parameter-to-the-mirror-Application)
+## Task 4 - Add a Parameter to the **mirror** Application [¶](#Task-4-Add-a-Parameter-to-the-mirror-Application-)
 
 -----
 
@@ -169,7 +169,7 @@ How would you specify the string "Hello World" for a parameter named
 
 <span id="Task-5-Allow-User-to-Decide-if-Alternating-Lines-or-Samples-are-Set-to-0-or-NULL"></span>
 
-## Task 5 - Allow User to Decide if Alternating Lines or Samples are Set to 0 or NULL [¶](#Task-5-Allow-User-to-Decide-if-Alternating-Lines-or-Samples-are-Set-to-0-or-NULL)
+## Task 5 - Allow User to Decide if Alternating Lines or Sles are Set to 0 or NULL [¶](#Task-5-Allow-User-to-Decide-if-Alternating-Lines-or-Sles-are-Set-to-0-or-NULL-)
 
 -----
 
@@ -184,7 +184,7 @@ How would you specify the string "Hello World" for a parameter named
 
 <span id="Task-6-Provide-Information-to-the-User"></span>
 
-## Task 6 - Provide Information to the User [¶](#Task-6-Provide-Information-to-the-User)
+## Task 6 - Provide Information to the User [¶](#Task-6-Provide-Information-to-the-User-)
 
 -----
 
@@ -200,7 +200,7 @@ How would you specify the string "Hello World" for a parameter named
 
 <span id="Task-7-Modify-the-Cube-Labels"></span>
 
-## Task 7 - Modify the Cube Labels [¶](#Task-7-Modify-the-Cube-Labels)
+## Task 7 - Modify the Cube Labels [¶](#Task-7-Modify-the-Cube-Labels-)
 
 -----
 
@@ -215,7 +215,7 @@ How would you specify the string "Hello World" for a parameter named
 
 <span id="Task-8-Create-Documentation"></span>
 
-## Task 8 - Create Documentation [¶](#Task-8-Create-Documentation)
+## Task 8 - Create Documentation [¶](#Task-8-Create-Documentation-)
 
 -----
 

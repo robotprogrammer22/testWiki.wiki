@@ -10,11 +10,11 @@
 
 <span id="Guidelines"></span>
 
-# Guidelines [¶](#Guidelines)
+# Guidelines [¶](#Guidelines-)
 
 <span id="Before-you-Report-an-Issue"></span>
 
-## Before you Report an Issue: [¶](#Before-you-Report-an-Issue)
+## Before you Report an Issue: [¶](#Before-you-Report-an-Issue-)
 
   - Make sure you are running the most recent version of ISIS3
   - Search for existing issues similar issues to yours. If you find a
@@ -28,7 +28,7 @@
 
 <span id="Step-by-step-Issue-Reporting"></span>
 
-## Step-by-step Issue Reporting: [¶](#Step-by-step-Issue-Reporting)
+## Step-by-step Issue Reporting: [¶](#Step-by-step-Issue-Reporting-)
 
 1.  Tell us if this is a Bug, a Feature Request, a Question, a
     Recommendation, a problem with Documentation, or a Crash that is
@@ -61,7 +61,7 @@
 
 <span id="Miscellaneous-guidelines"></span>
 
-## Miscellaneous guidelines [¶](#Miscellaneous-guidelines)
+## Miscellaneous guidelines [¶](#Miscellaneous-guidelines-)
 
 1.  If you have multiple problems, please create separate issues for
     each one.

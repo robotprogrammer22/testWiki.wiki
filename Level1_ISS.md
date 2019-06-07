@@ -10,27 +10,27 @@
 
 <span id="Level-1-ISS"></span>
 
-# Level 1 ISS [¶](#Level-1-ISS)
+# Level 1 ISS [¶](#Level-1-ISS-)
 
 -----
 
-  - [Level 1 ISS](#Level-1-ISS)
-      - [ISS Radiometric Calibration](#ISS-Radiometric-Calibration)
-      - [Noise Removal](#Noise-Removal)
-      - [Remove random pixel noise](#Remove-random-pixel-noise)
+  - [Level 1 ISS](#Level-1-ISS-)
+      - [ISS Radiometric Calibration](#ISS-Radiometric-Calibration-)
+      - [Noise Removal](#Noise-Removal-)
+      - [Remove random pixel noise](#Remove-random-pixel-noise-)
   - [\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!ENTER CASSINI ISS JAVASCRIPT
-    WIDGET\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!](#ENTER-CASSINI-ISS-JAVASCRIPT-WIDGET)
-      - [Fill-in NULL pixels](#Fill-in-NULL-pixels)
-      - [Random NULL pixels](#Random-NULL-pixels)
-      - [Truncated lines](#Truncated-lines)
-      - [Remove frame-edge noise](#Remove-frame-edge-noise)
+    WIDGET\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!](#ENTER-CASSINI-ISS-JAVASCRIPT-WIDGET-)
+      - [Fill-in NULL pixels](#Fill-in-NULL-pixels-)
+      - [Random NULL pixels](#Random-NULL-pixels-)
+      - [Truncated lines](#Truncated-lines-)
+      - [Remove frame-edge noise](#Remove-frame-edge-noise-)
   - [\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!ENTER
     JAVASCRIPT
-    WIDGET\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!](#ENTER-JAVASCRIPT-WIDGET)
+    WIDGET\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!](#ENTER-JAVASCRIPT-WIDGET-)
 
 <span id="ISS-Radiometric-Calibration"></span>
 
-## ISS Radiometric Calibration [¶](#ISS-Radiometric-Calibration)
+## ISS Radiometric Calibration [¶](#ISS-Radiometric-Calibration-)
 
 -----
 
@@ -58,7 +58,7 @@ Example:
 
 <span id="Noise-Removal"></span>
 
-## Noise Removal [¶](#Noise-Removal)
+## Noise Removal [¶](#Noise-Removal-)
 
 -----
 
@@ -69,7 +69,7 @@ the calibration correction.
 
 <span id="Remove-random-pixel-noise"></span>
 
-## Remove random pixel noise [¶](#Remove-random-pixel-noise)
+## Remove random pixel noise [¶](#Remove-random-pixel-noise-)
 
 -----
 
@@ -104,11 +104,11 @@ Hit **refresh** if an image is not displayed in black box
 
 <span id="ENTER-CASSINI-ISS-JAVASCRIPT-WIDGET"></span>
 
-# **\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!ENTER CASSINI ISS JAVASCRIPT WIDGET\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!** [¶](#ENTER-CASSINI-ISS-JAVASCRIPT-WIDGET)
+# **\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!ENTER CASSINI ISS JAVASCRIPT WIDGET\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!** [¶](#ENTER-CASSINI-ISS-JAVASCRIPT-WIDGET-)
 
 <span id="Fill-in-NULL-pixels"></span>
 
-## Fill-in NULL pixels [¶](#Fill-in-NULL-pixels)
+## Fill-in NULL pixels [¶](#Fill-in-NULL-pixels-)
 
 -----
 
@@ -117,7 +117,7 @@ Hit **refresh** if an image is not displayed in black box
 
 <span id="Random-NULL-pixels"></span>
 
-## Random NULL pixels [¶](#Random-NULL-pixels)
+## Random NULL pixels [¶](#Random-NULL-pixels-)
 
 -----
 
@@ -146,7 +146,7 @@ Pixels](https://robotprogrammer22.github.io/testWiki/The_Power_of_Spatial_Filter
 
 <span id="Truncated-lines"></span>
 
-## Truncated lines [¶](#Truncated-lines)
+## Truncated lines [¶](#Truncated-lines-)
 
 -----
 
@@ -172,7 +172,7 @@ using the (
 
 <span id="Remove-frame-edge-noise"></span>
 
-## Remove frame-edge noise [¶](#Remove-frame-edge-noise)
+## Remove frame-edge noise [¶](#Remove-frame-edge-noise-)
 
 -----
 
@@ -201,7 +201,7 @@ Pixels?](https://robotprogrammer22.github.io/testWiki/Special_Pixels.html)
 
 <span id="ENTER-JAVASCRIPT-WIDGET"></span>
 
-# **\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!ENTER JAVASCRIPT WIDGET\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!** [¶](#ENTER-JAVASCRIPT-WIDGET)
+# **\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!ENTER JAVASCRIPT WIDGET\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!\!** [¶](#ENTER-JAVASCRIPT-WIDGET-)
 
 Before/After trimming off edge noise
 

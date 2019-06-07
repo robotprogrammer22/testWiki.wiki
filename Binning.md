@@ -10,7 +10,7 @@
 
 <span id="Binning"></span>
 
-# Binning [¶](#Binning)
+# Binning [¶](#Binning-)
 
 -----
 

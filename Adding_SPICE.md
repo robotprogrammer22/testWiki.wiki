@@ -10,7 +10,7 @@
 
 <span id="Adding-SPICE"></span>
 
-## Adding SPICE [¶](#Adding-SPICE)
+## Adding SPICE [¶](#Adding-SPICE-)
 
 -----
 
@@ -46,7 +46,7 @@ parameters:
 
 <span id="Related-ISIS-Applications"></span>
 
-### Related ISIS Applications [¶](#Related-ISIS-Applications)
+### Related ISIS Applications [¶](#Related-ISIS-Applications-)
 
 See the following ISIS documentation for information about the
 applications you will need to use to perform this procedure:

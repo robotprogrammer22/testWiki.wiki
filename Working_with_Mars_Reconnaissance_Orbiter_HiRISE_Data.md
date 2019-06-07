@@ -10,64 +10,64 @@
 
 <span id="Working-with-Mars-Reconnaissance-Orbiter-HiRISE-Data"></span>
 
-# Working with Mars Reconnaissance Orbiter HiRISE Data [¶](#Working-with-Mars-Reconnaissance-Orbiter-HiRISE-Data)
+# Working with Mars Reconnaissance Orbiter HiRISE Data [¶](#Working-with-Mars-Reconnaissance-Orbiter-HiRISE-Data-)
 
 -----
 
   - [Working with Mars Reconnaissance Orbiter HiRISE
-    Data](#Working-with-Mars-Reconnaissance-Orbiter-HiRISE-Data)
-      - [About MRO HiRISE](#About-MRO-HiRISE)
-  - [HiRISE](#HiRISE)
-      -   - [Instrument Overview](#Instrument-Overview)
-          - [Technical Details](#Technical-Details)
+    Data](#Working-with-Mars-Reconnaissance-Orbiter-HiRISE-Data-)
+      - [About MRO HiRISE](#About-MRO-HiRISE-)
+  - [HiRISE](#HiRISE-)
+      -   - [Instrument Overview](#Instrument-Overview-)
+          - [Technical Details](#Technical-Details-)
           - [References & Related
-            Resources](#References-amp-Related-Resources)
+            Resources](#References--Related-Resources-)
     
       - [Cartographic Processing HiRISE
-        Data](#Cartographic-Processing-HiRISE-Data)
+        Data](#Cartographic-Processing-HiRISE-Data-)
         
-          - [Level 0 Processing](#Level-0-Processing)
-          - [Level 1 Processing](#Level-1-Processing)
-          - [Level 2 Processing](#Level-2-Processing)
+          - [Level 0 Processing](#Level-0-Processing-)
+          - [Level 1 Processing](#Level-1-Processing-)
+          - [Level 2 Processing](#Level-2-Processing-)
     
-      - [Batch Processing](#Batch-Processing)
+      - [Batch Processing](#Batch-Processing-)
         
           - [Related ISIS3 Applications &
-            Documentation](#Related-ISIS3-Applications-amp-Documentation)
+            Documentation](#Related-ISIS3-Applications--Documentation-)
     
-      - [Exporting ISIS3 Data](#Exporting-ISIS3-Data)
+      - [Exporting ISIS3 Data](#Exporting-ISIS3-Data-)
         
           - [Exporting large HiRISE
-            images](#Exporting-large-HiRISE-images)
-          - [Related ISIS3 Applications](#Related-ISIS3-Applications)
+            images](#Exporting-large-HiRISE-images-)
+          - [Related ISIS3 Applications](#Related-ISIS3-Applications-)
     
-      - [Create a HiRISE Anaglyph](#Create-a-HiRISE-Anaglyph)
+      - [Create a HiRISE Anaglyph](#Create-a-HiRISE-Anaglyph-)
     
       - [HiRISE-to-HiRISE Geometric
-        Control](#HiRISE-to-HiRISE-Geometric-Control)
+        Control](#HiRISE-to-HiRISE-Geometric-Control-)
         
           - [Collect tiepoints for each
-            observations](#Collect-tiepoints-for-each-observations)
+            observations](#Collect-tiepoints-for-each-observations-)
           - [Evaluate the results of automatic seeding and
-            registration](#Evaluate-the-results-of-automatic-seeding-and-registration)
+            registration](#Evaluate-the-results-of-automatic-seeding-and-registration-)
           - [Add and register control measures between the two
             observations to link them
-            together](#Add-and-register-control-measures-between-the-two-observations-to-link-them-together)
+            together](#Add-and-register-control-measures-between-the-two-observations-to-link-them-together-)
           - [Use qnet to constrain
-            tiepoints](#Use-qnet-to-constrain-tiepoints)
-          - [Bundle adjustment](#Bundle-adjustment)
-          - [Map projection and mosaic](#Map-projection-and-mosaic)
-          - [Related ISIS3 Applications](#Related-ISIS3-Applications-2)
+            tiepoints](#Use-qnet-to-constrain-tiepoints-)
+          - [Bundle adjustment](#Bundle-adjustment-)
+          - [Map projection and mosaic](#Map-projection-and-mosaic-)
+          - [Related ISIS3 Applications](#Related-ISIS3-Applications-2-)
 
 <span id="About-MRO-HiRISE"></span>
 
-## About MRO HiRISE [¶](#About-MRO-HiRISE)
+## About MRO HiRISE [¶](#About-MRO-HiRISE-)
 
 -----
 
 <span id="HiRISE"></span>
 
-# HiRISE [¶](#HiRISE)
+# HiRISE [¶](#HiRISE-)
 
 -----
 
@@ -75,7 +75,7 @@
 
 <span id="Instrument-Overview"></span>
 
-### Instrument Overview [¶](#Instrument-Overview)
+### Instrument Overview [¶](#Instrument-Overview-)
 
 HiRISE has acquired more than 20,000 images of the martian surface in
 unprecedented detail.
@@ -103,7 +103,7 @@ possible future landing sites.
 
 <span id="Technical-Details"></span>
 
-### Technical Details [¶](#Technical-Details)
+### Technical Details [¶](#Technical-Details-)
 
 This telescopic camera has a primary mirror diameter of 50 centimeters
 and a field of view of 1.15°. At its focal plane, the instrument holds
@@ -147,7 +147,7 @@ at the [University of Arizona](http://www.arizona.edu/) .
 
 <span id="References-amp-Related-Resources"></span>
 
-### References & Related Resources [¶](#References-amp-Related-Resources)
+### References & Related Resources [¶](#References--Related-Resources-)
 
   - [HiRISE instrument
     description](http://mars.jpl.nasa.gov/mro/mission/instruments/hirise/)
@@ -161,13 +161,13 @@ at the [University of Arizona](http://www.arizona.edu/) .
 
 <span id="Cartographic-Processing-HiRISE-Data"></span>
 
-## Cartographic Processing HiRISE Data [¶](#Cartographic-Processing-HiRISE-Data)
+## Cartographic Processing HiRISE Data [¶](#Cartographic-Processing-HiRISE-Data-)
 
 -----
 
 <span id="Level-0-Processing"></span>
 
-### **[Level 0 Processing](Level0_HiRISE)** [¶](#Level-0-Processing)
+### **[Level 0 Processing](Level0_HiRISE)** [¶](#Level-0-Processing-)
 
 1.  [Data Acquisition](Level0_HiRISE)
 2.  [Ingestion](Level0_HiRISE)
@@ -176,7 +176,7 @@ at the [University of Arizona](http://www.arizona.edu/) .
 
 <span id="Level-1-Processing"></span>
 
-### **[Level 1 Processing](Level1_HiRISE)** [¶](#Level-1-Processing)
+### **[Level 1 Processing](Level1_HiRISE)** [¶](#Level-1-Processing-)
 
 1.  [Radiometric Calibration](Level1_HiRISE)
 2.  [Channel Stitching](Level1_HiRISE)
@@ -184,7 +184,7 @@ at the [University of Arizona](http://www.arizona.edu/) .
 
 <span id="Level-2-Processing"></span>
 
-### **[Level 2 Processing](Level2_HiRISE)** [¶](#Level-2-Processing)
+### **[Level 2 Processing](Level2_HiRISE)** [¶](#Level-2-Processing-)
 
 1.  [Overview](Level2_HiRISE)
 2.  [Map Projection](Level2_HiRISE)
@@ -193,7 +193,7 @@ at the [University of Arizona](http://www.arizona.edu/) .
 
 <span id="Batch-Processing"></span>
 
-## Batch Processing [¶](#Batch-Processing)
+## Batch Processing [¶](#Batch-Processing-)
 
 -----
 
@@ -234,7 +234,7 @@ applications and run those applications using the batchlist option:
 
 <span id="Related-ISIS3-Applications-amp-Documentation"></span>
 
-### Related ISIS3 Applications & Documentation [¶](#Related-ISIS3-Applications-amp-Documentation)
+### Related ISIS3 Applications & Documentation [¶](#Related-ISIS3-Applications--Documentation-)
 
 See the following ISIS3 documentation for information about the
 applications  
@@ -256,7 +256,7 @@ you will need to use to perform this procedure:
 
 <span id="Exporting-ISIS3-Data"></span>
 
-## Exporting ISIS3 Data [¶](#Exporting-ISIS3-Data)
+## Exporting ISIS3 Data [¶](#Exporting-ISIS3-Data-)
 
 -----
 
@@ -264,7 +264,7 @@ you will need to use to perform this procedure:
 
 <span id="Exporting-large-HiRISE-images"></span>
 
-### Exporting large HiRISE images [¶](#Exporting-large-HiRISE-images)
+### Exporting large HiRISE images [¶](#Exporting-large-HiRISE-images-)
 
 HiRISE mosaics are very large and our export application
 [**isis2std**](http://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/isis2std/isis2std.html)
@@ -273,7 +273,7 @@ size of the image to export by either cropping or reducing.
 
 <span id="Related-ISIS3-Applications"></span>
 
-### Related ISIS3 Applications [¶](#Related-ISIS3-Applications)
+### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-)
 
 See the following ISIS3 documentation for information about the
 applications you will need to use to perform this procedure:
@@ -285,7 +285,7 @@ applications you will need to use to perform this procedure:
 
 <span id="Create-a-HiRISE-Anaglyph"></span>
 
-## Create a HiRISE Anaglyph [¶](#Create-a-HiRISE-Anaglyph)
+## Create a HiRISE Anaglyph [¶](#Create-a-HiRISE-Anaglyph-)
 
 -----
 
@@ -293,7 +293,7 @@ See: [HiRISE Anaglyphs](HiRISE_Anaglyphs)
 
 <span id="HiRISE-to-HiRISE-Geometric-Control"></span>
 
-## HiRISE-to-HiRISE Geometric Control [¶](#HiRISE-to-HiRISE-Geometric-Control)
+## HiRISE-to-HiRISE Geometric Control [¶](#HiRISE-to-HiRISE-Geometric-Control-)
 
 -----
 
@@ -307,7 +307,7 @@ projected, tone matched, and mosaicked together.
 
 <span id="Collect-tiepoints-for-each-observations"></span>
 
-### Collect tiepoints for each observations [¶](#Collect-tiepoints-for-each-observations)
+### Collect tiepoints for each observations [¶](#Collect-tiepoints-for-each-observations-)
 
     1.  Generate normalized cube files for each observation by running steps 1 to 7
         See steps under Batch Processing (above section)
@@ -364,7 +364,7 @@ and
 
 <span id="Evaluate-the-results-of-automatic-seeding-and-registration"></span>
 
-### Evaluate the results of automatic seeding and registration [¶](#Evaluate-the-results-of-automatic-seeding-and-registration)
+### Evaluate the results of automatic seeding and registration [¶](#Evaluate-the-results-of-automatic-seeding-and-registration-)
 
 Display the result with **qmos** to see the distribution of control
 points and the point types (blue=successful, red=failed)
@@ -394,7 +394,7 @@ Note: The ignored points and measures were deleted in the plot above
 
 <span id="Add-and-register-control-measures-between-the-two-observations-to-link-them-together"></span>
 
-### Add and register control measures between the two observations to link them together [¶](#Add-and-register-control-measures-between-the-two-observations-to-link-them-together)
+### Add and register control measures between the two observations to link them together [¶](#Add-and-register-control-measures-between-the-two-observations-to-link-them-together-)
 
 ``` 
  1.  Remove all the ignored points and measures before adding additional 
@@ -442,7 +442,7 @@ information.
 
 <span id="Use-qnet-to-constrain-tiepoints"></span>
 
-### Use qnet to constrain tiepoints [¶](#Use-qnet-to-constrain-tiepoints)
+### Use qnet to constrain tiepoints [¶](#Use-qnet-to-constrain-tiepoints-)
 
 We will be adjusting all the images relative to one image instead of to
 actual ground coordinates. Use the interactive program
@@ -522,7 +522,7 @@ Save the control network file.
 
 <span id="Bundle-adjustment"></span>
 
-### Bundle adjustment [¶](#Bundle-adjustment)
+### Bundle adjustment [¶](#Bundle-adjustment-)
 
 After constraining at least 3 tiepoints, run the bundle adjustment
 program
@@ -569,7 +569,7 @@ as presented in June 26, 2012 at the Planetary Data Workshop:
 
 <span id="Map-projection-and-mosaic"></span>
 
-### Map projection and mosaic [¶](#Map-projection-and-mosaic)
+### Map projection and mosaic [¶](#Map-projection-and-mosaic-)
 
 The final step is to project the images, tone match the set, and mosaic
 the files together. A map template is needed in order to project the
@@ -612,7 +612,7 @@ observations](attachments/download/983/HiRISE_equalizer_automos.png)
 
 <span id="Related-ISIS3-Applications-2"></span>
 
-### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-2)
+### Related ISIS3 Applications [¶](#Related-ISIS3-Applications-2-)
 
 See the following ISIS3 documentation for information about the
 applications you will need to use to perform this procedure:

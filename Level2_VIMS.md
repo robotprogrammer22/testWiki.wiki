@@ -10,18 +10,18 @@
 
 <span id="Level2-VIMS"></span>
 
-# Level2 VIMS [¶](#Level2-VIMS)
+# Level2 VIMS [¶](#Level2-VIMS-)
 
 -----
 
-  - [Level2 VIMS](#Level2-VIMS)
-      - [Overview](#Overview)
-      - [Map Projecting a VIMS Image](#Map-Projecting-a-VIMS-Image)
-          - [Multiple Line VIMS cube](#Multiple-Line-VIMS-cube)
+  - [Level2 VIMS](#Level2-VIMS-)
+      - [Overview](#Overview-)
+      - [Map Projecting a VIMS Image](#Map-Projecting-a-VIMS-Image-)
+          - [Multiple Line VIMS cube](#Multiple-Line-VIMS-cube-)
 
 <span id="Overview"></span>
 
-## Overview [¶](#Overview)
+## Overview [¶](#Overview-)
 
 -----
 
@@ -34,7 +34,7 @@ additional information, refer to:
 
 <span id="Map-Projecting-a-VIMS-Image"></span>
 
-## Map Projecting a VIMS Image [¶](#Map-Projecting-a-VIMS-Image)
+## Map Projecting a VIMS Image [¶](#Map-Projecting-a-VIMS-Image-)
 
 -----
 
@@ -43,7 +43,7 @@ applied ( [Level0 processing](Level0_VIMS) ).
 
 <span id="Multiple-Line-VIMS-cube"></span>
 
-### Multiple Line VIMS cube [¶](#Multiple-Line-VIMS-cube)
+### Multiple Line VIMS cube [¶](#Multiple-Line-VIMS-cube-)
 
 For a multiple line cube, the 'cam2map' application will orthorectify a
 VIMS cube to any available map projection.

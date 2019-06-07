@@ -10,7 +10,7 @@
 
 <span id="Locating-and-Ingesting-Image-Data"></span>
 
-# Locating and Ingesting Image Data [¶](#Locating-and-Ingesting-Image-Data)
+# Locating and Ingesting Image Data [¶](#Locating-and-Ingesting-Image-Data-)
 
 -----
 
@@ -19,32 +19,32 @@ to you. When you have located the image data, this lesson will help you
 prepare the data so you can process it in the ISIS3 system.
 
   - [Locating and Ingesting Image
-    Data](#Locating-and-Ingesting-Image-Data)
-      - [Planetary Image Atlas](#Planetary-Image-Atlas)
-          - [Venus](#Venus)
-          - [Moon](#Moon)
-          - [Mars](#Mars)
-          - [Outer planets](#Outer-planets)
+    Data](#Locating-and-Ingesting-Image-Data-)
+      - [Planetary Image Atlas](#Planetary-Image-Atlas-)
+          - [Venus](#Venus-)
+          - [Moon](#Moon-)
+          - [Mars](#Mars-)
+          - [Outer planets](#Outer-planets-)
       - [Power Tips for the PDS Image
-        Atlas](#Power-Tips-for-the-PDS-Image-Atlas)
+        Atlas](#Power-Tips-for-the-PDS-Image-Atlas-)
       - [Using the Cumulative Index and
-        Table](#Using-the-Cumulative-Index-and-Table)
+        Table](#Using-the-Cumulative-Index-and-Table-)
           -   - [Where do I find the Cumulative Index and Table
-                files?](#Where-do-I-find-the-Cumulative-Index-and-Table-files)
+                files?](#Where-do-I-find-the-Cumulative-Index-and-Table-files-)
       - [Other Planetary Image Data
-        Resources](#Other-Planetary-Image-Data-Resources)
-      - [Introduction to Importing](#Introduction-to-Importing)
-      - [General Importers](#General-Importers)
+        Resources](#Other-Planetary-Image-Data-Resources-)
+      - [Introduction to Importing](#Introduction-to-Importing-)
+      - [General Importers](#General-Importers-)
           - [Planetary Data System (PDS) labeled image
-            files](#Planetary-Data-System-PDS-labeled-image-files)
-      - [Raw image files](#Raw-image-files)
+            files](#Planetary-Data-System-PDS-labeled-image-files-)
+      - [Raw image files](#Raw-image-files-)
           - [Video Image Communication and Retrieval (VICAR) image
-            files](#Video-Image-Communication-and-Retrieval-VICAR-image-files)
-      - [Importing Mission Data](#Importing-Mission-Data)
+            files](#Video-Image-Communication-and-Retrieval-VICAR-image-files-)
+      - [Importing Mission Data](#Importing-Mission-Data-)
 
 <span id="Planetary-Image-Atlas"></span>
 
-## Planetary Image Atlas [¶](#Planetary-Image-Atlas)
+## Planetary Image Atlas [¶](#Planetary-Image-Atlas-)
 
 -----
 
@@ -66,13 +66,13 @@ Data can be found for each planet, mission and instrument listed below.
 
 <span id="Venus"></span>
 
-### Venus [¶](#Venus)
+### Venus [¶](#Venus-)
 
   - *Magellan* : Synthetic Aperature Radar (SAR)
 
 <span id="Moon"></span>
 
-### Moon [¶](#Moon)
+### Moon [¶](#Moon-)
 
   - *Clementine* : Star Tracker A and B (STAR-A and STAR-B), High
     Resolution (HIRES), Long Wave Infrared (LWIR), Near Infrared (NIR),
@@ -80,7 +80,7 @@ Data can be found for each planet, mission and instrument listed below.
 
 <span id="Mars"></span>
 
-### Mars [¶](#Mars)
+### Mars [¶](#Mars-)
 
   - *Mars Odyssey* : Thermal Emission Imaging System
     [THEMIS](http://themis-data.asu.edu/) , and Gamma Ray Spectrometer
@@ -99,7 +99,7 @@ Data can be found for each planet, mission and instrument listed below.
 
 <span id="Outer-planets"></span>
 
-### Outer planets [¶](#Outer-planets)
+### Outer planets [¶](#Outer-planets-)
 
   - *Voyager* : Imaging Science Subsystem Narrow Angle (ISS-NA)and Wide
     Angle (ISS-WA)
@@ -110,7 +110,7 @@ Data can be found for each planet, mission and instrument listed below.
 
 <span id="Power-Tips-for-the-PDS-Image-Atlas"></span>
 
-## Power Tips for the PDS Image Atlas [¶](#Power-Tips-for-the-PDS-Image-Atlas)
+## Power Tips for the PDS Image Atlas [¶](#Power-Tips-for-the-PDS-Image-Atlas-)
 
 -----
 
@@ -145,7 +145,7 @@ and weed out the ones you don't.
 
 <span id="Using-the-Cumulative-Index-and-Table"></span>
 
-## Using the Cumulative Index and Table [¶](#Using-the-Cumulative-Index-and-Table)
+## Using the Cumulative Index and Table [¶](#Using-the-Cumulative-Index-and-Table-)
 
 -----
 
@@ -176,7 +176,7 @@ collection so that all the products will be represented.
 
 <span id="Where-do-I-find-the-Cumulative-Index-and-Table-files"></span>
 
-#### Where do I find the Cumulative Index and Table files? [¶](#Where-do-I-find-the-Cumulative-Index-and-Table-files)
+#### Where do I find the Cumulative Index and Table files? [¶](#Where-do-I-find-the-Cumulative-Index-and-Table-files-)
 
 These files are included in the directory structure for a mission's
 [PDS](http://pds.nasa.gov/) data distribution. The data distribution is
@@ -213,7 +213,7 @@ for this specific volume.
 
 <span id="Other-Planetary-Image-Data-Resources"></span>
 
-## Other Planetary Image Data Resources [¶](#Other-Planetary-Image-Data-Resources)
+## Other Planetary Image Data Resources [¶](#Other-Planetary-Image-Data-Resources-)
 
 -----
 
@@ -227,7 +227,7 @@ The following are just a few sites distributing planetary data.
 
 <span id="Introduction-to-Importing"></span>
 
-## Introduction to Importing [¶](#Introduction-to-Importing)
+## Introduction to Importing [¶](#Introduction-to-Importing-)
 
 -----
 
@@ -246,7 +246,7 @@ import a file -- choose the one that is best for your data set:
 
 <span id="General-Importers"></span>
 
-## General Importers [¶](#General-Importers)
+## General Importers [¶](#General-Importers-)
 
 -----
 
@@ -260,7 +260,7 @@ nor can the cubes created by them be projected.
 
 <span id="Planetary-Data-System-PDS-labeled-image-files"></span>
 
-### Planetary Data System (PDS) labeled image files [¶](#Planetary-Data-System-PDS-labeled-image-files)
+### Planetary Data System (PDS) labeled image files [¶](#Planetary-Data-System-PDS-labeled-image-files-)
 
 **pds2isis**
 
@@ -285,7 +285,7 @@ convert it to an ISIS3 cube, and view it using qview.
 
 <span id="Raw-image-files"></span>
 
-## Raw image files [¶](#Raw-image-files)
+## Raw image files [¶](#Raw-image-files-)
 
 -----
 
@@ -325,7 +325,7 @@ convert it to an ISIS3 cube, and view it using qview. Hint: the image is
 
 <span id="Video-Image-Communication-and-Retrieval-VICAR-image-files"></span>
 
-### Video Image Communication and Retrieval (VICAR) image files [¶](#Video-Image-Communication-and-Retrieval-VICAR-image-files)
+### Video Image Communication and Retrieval (VICAR) image files [¶](#Video-Image-Communication-and-Retrieval-VICAR-image-files-)
 
 **vicar2isis**
 
@@ -347,7 +347,7 @@ Download a sample VICAR file (
 
 <span id="Importing-Mission-Data"></span>
 
-## Importing Mission Data [¶](#Importing-Mission-Data)
+## Importing Mission Data [¶](#Importing-Mission-Data-)
 
 -----
 

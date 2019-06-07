@@ -10,7 +10,7 @@
 
 <span id="HiRISE-Anaglyphs"></span>
 
-# HiRISE Anaglyphs [¶](#HiRISE-Anaglyphs)
+# HiRISE Anaglyphs [¶](#HiRISE-Anaglyphs-)
 
 -----
 
@@ -21,23 +21,23 @@ coverage; Polar region stereo coverage is more complicated and has not
 been ‘stream-  
 lined’ yet.
 
-  - [HiRISE Anaglyphs](#HiRISE-Anaglyphs)
-      - [Preparation - SPICE](#Preparation-SPICE)
+  - [HiRISE Anaglyphs](#HiRISE-Anaglyphs-)
+      - [Preparation - SPICE](#Preparation-SPICE-)
           - [Run spicefit on all Red CCD’s 0-9 for both image
-            observations](#Run-spicefit-on-all-Red-CCDs-0-9-for-both-image-observations)
-          - [Retrieve the “local radius”](#Retrieve-the-local-radius)
-          - [Modify Labels](#Modify-Labels)
+            observations](#Run-spicefit-on-all-Red-CCDs-0-9-for-both-image-observations-)
+          - [Retrieve the “local radius”](#Retrieve-the-local-radius-)
+          - [Modify Labels](#Modify-Labels-)
           - [Kernels Group with modified
-            keywords](#Kernels-Group-with-modified-keywords)
-      - [Map Projection - Template](#Map-Projection-Template)
-      - [Map Projection](#Map-Projection)
-          - [Create Two Red\[0-9\] Mosaics](#Create-Two-Red0-9-Mosaics)
-          - [Assumptions](#Assumptions)
-      - [Stack Left/Right Observations](#Stack-LeftRight-Observations)
+            keywords](#Kernels-Group-with-modified-keywords-)
+      - [Map Projection - Template](#Map-Projection-Template-)
+      - [Map Projection](#Map-Projection-)
+          - [Create Two Red\[0-9\] Mosaics](#Create-Two-Red0-9-Mosaics-)
+          - [Assumptions](#Assumptions-)
+      - [Stack Left/Right Observations](#Stack-LeftRight-Observations-)
 
 <span id="Preparation-SPICE"></span>
 
-## Preparation - SPICE [¶](#Preparation-SPICE)
+## Preparation - SPICE [¶](#Preparation-SPICE-)
 
 -----
 
@@ -68,7 +68,7 @@ lined’ yet.
 
 <span id="Run-spicefit-on-all-Red-CCDs-0-9-for-both-image-observations"></span>
 
-### Run spicefit on all Red CCD’s 0-9 for both image observations [¶](#Run-spicefit-on-all-Red-CCDs-0-9-for-both-image-observations)
+### Run spicefit on all Red CCD’s 0-9 for both image observations [¶](#Run-spicefit-on-all-Red-CCDs-0-9-for-both-image-observations-)
 
   - [spicefit](https://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/spicefit/spicefit.html)
     from=psp\_red0.cub...
@@ -89,7 +89,7 @@ lined’ yet.
 
 <span id="Retrieve-the-local-radius"></span>
 
-### Retrieve the “local radius” [¶](#Retrieve-the-local-radius)
+### Retrieve the “local radius” [¶](#Retrieve-the-local-radius-)
 
   - The default system shape model will be referenced (spiceinit)
   - Specify the center of each observation
@@ -120,7 +120,7 @@ lined’ yet.
 
 <span id="Modify-Labels"></span>
 
-### Modify Labels [¶](#Modify-Labels)
+### Modify Labels [¶](#Modify-Labels-)
 
   - For both observations; all Red CCD’s0-9
   - Remove ShapeModel reference from labels
@@ -148,7 +148,7 @@ lined’ yet.
 
 <span id="Kernels-Group-with-modified-keywords"></span>
 
-### Kernels Group with modified keywords [¶](#Kernels-Group-with-modified-keywords)
+### Kernels Group with modified keywords [¶](#Kernels-Group-with-modified-keywords-)
 
 ``` 
  Group = Kernels
@@ -183,7 +183,7 @@ lined’ yet.
 
 <span id="Map-Projection-Template"></span>
 
-## Map Projection - Template [¶](#Map-Projection-Template)
+## Map Projection - Template [¶](#Map-Projection-Template-)
 
 -----
 
@@ -214,7 +214,7 @@ lined’ yet.
 
 <span id="Map-Projection"></span>
 
-## Map Projection [¶](#Map-Projection)
+## Map Projection [¶](#Map-Projection-)
 
 -----
 
@@ -243,7 +243,7 @@ lined’ yet.
 
 <span id="Create-Two-Red0-9-Mosaics"></span>
 
-### Create Two Red\[0-9\] Mosaics [¶](#Create-Two-Red0-9-Mosaics)
+### Create Two Red\[0-9\] Mosaics [¶](#Create-Two-Red0-9-Mosaics-)
 
   - Create a list of cam2map output files for each observation
   - Mosaic the projected Red CCD’s
@@ -272,7 +272,7 @@ lined’ yet.
 
 <span id="Assumptions"></span>
 
-### Assumptions [¶](#Assumptions)
+### Assumptions [¶](#Assumptions-)
 
   - Observation pair has a longitude range within 0 –360 longitude
   - LongitudeDomain= 360
@@ -283,7 +283,7 @@ lined’ yet.
 
 <span id="Stack-LeftRight-Observations"></span>
 
-## Stack Left/Right Observations [¶](#Stack-LeftRight-Observations)
+## Stack Left/Right Observations [¶](#Stack-LeftRight-Observations-)
 
 -----
 

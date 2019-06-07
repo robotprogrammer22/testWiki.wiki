@@ -10,7 +10,7 @@
 
 <span id="Exercises-2"></span>
 
-# Exercises 2 [¶](#Exercises-2)
+# Exercises 2 [¶](#Exercises-2-)
 
 -----
 
@@ -19,29 +19,29 @@ slightly more advanced features of the ISIS3 API. In this exercise you
 will be writing an ISIS3 application that does simple differences
 between adjacent pixels in the line or sample directions.
 
-  - [Exercises 2](#Exercises-2)
-      - [Setup](#Setup)
+  - [Exercises 2](#Exercises-2-)
+      - [Setup](#Setup-)
       - [Task 1 - Rename the copy of mirror to
-        diff](#Task-1-Rename-the-copy-of-mirror-to-diff)
+        diff](#Task-1-Rename-the-copy-of-mirror-to-diff-)
       - [Task 2 - Modify the IsisMain and Processing
-        function](#Task-2-Modify-the-IsisMain-and-Processing-function)
+        function](#Task-2-Modify-the-IsisMain-and-Processing-function-)
       - [Task 3 - Add the ability to subtract the left
-        neighbour](#Task-3-Add-the-ability-to-subtract-the-left-neighbour)
+        neighbour](#Task-3-Add-the-ability-to-subtract-the-left-neighbour-)
       - [Task 4 - Add the ability to subtract
-        lines](#Task-4-Add-the-ability-to-subtract-lines)
+        lines](#Task-4-Add-the-ability-to-subtract-lines-)
       - [Task 5 - What about special
-        pixels?](#Task-5-What-about-special-pixels)
-      - [Task 6 - Don't duplicate code](#Task-6-Dont-duplicate-code)
-      - [Task 7 - Check your results](#Task-7-Check-your-results)
+        pixels?](#Task-5-What-about-special-pixels-)
+      - [Task 6 - Don't duplicate code](#Task-6-Dont-duplicate-code-)
+      - [Task 7 - Check your results](#Task-7-Check-your-results-)
       - [Task 8 - Remove Global
-        Variables](#Task-8-Remove-Global-Variables)
+        Variables](#Task-8-Remove-Global-Variables-)
       - [Task 9 - Create tests for your new
-        software](#Task-9-Create-tests-for-your-new-software)
-      - [Task 10 - Check code coverage](#Task-10-Check-code-coverage)
+        software](#Task-9-Create-tests-for-your-new-software-)
+      - [Task 10 - Check code coverage](#Task-10-Check-code-coverage-)
 
 <span id="Setup"></span>
 
-## Setup [¶](#Setup)
+## Setup [¶](#Setup-)
 
 -----
 
@@ -56,7 +56,7 @@ directory.
 
 <span id="Task-1-Rename-the-copy-of-mirror-to-diff"></span>
 
-## Task 1 - Rename the copy of **mirror** to **diff** [¶](#Task-1-Rename-the-copy-of-mirror-to-diff)
+## Task 1 - Rename the copy of **mirror** to **diff** [¶](#Task-1-Rename-the-copy-of-mirror-to-diff-)
 
 -----
 
@@ -71,7 +71,7 @@ directory.
 
 <span id="Task-2-Modify-the-IsisMain-and-Processing-function"></span>
 
-## Task 2 - Modify the IsisMain and Processing function [¶](#Task-2-Modify-the-IsisMain-and-Processing-function)
+## Task 2 - Modify the IsisMain and Processing function [¶](#Task-2-Modify-the-IsisMain-and-Processing-function-)
 
 -----
 
@@ -83,7 +83,7 @@ directory.
 
 <span id="Task-3-Add-the-ability-to-subtract-the-left-neighbour"></span>
 
-## Task 3 - Add the ability to subtract the left neighbour [¶](#Task-3-Add-the-ability-to-subtract-the-left-neighbour)
+## Task 3 - Add the ability to subtract the left neighbour [¶](#Task-3-Add-the-ability-to-subtract-the-left-neighbour-)
 
 -----
 
@@ -99,7 +99,7 @@ directory.
 
 <span id="Task-4-Add-the-ability-to-subtract-lines"></span>
 
-## Task 4 - Add the ability to subtract lines [¶](#Task-4-Add-the-ability-to-subtract-lines)
+## Task 4 - Add the ability to subtract lines [¶](#Task-4-Add-the-ability-to-subtract-lines-)
 
 -----
 
@@ -112,7 +112,7 @@ directory.
 
 <span id="Task-5-What-about-special-pixels"></span>
 
-## Task 5 - What about special pixels? [¶](#Task-5-What-about-special-pixels)
+## Task 5 - What about special pixels? [¶](#Task-5-What-about-special-pixels-)
 
 -----
 
@@ -124,7 +124,7 @@ directory.
 
 <span id="Task-6-Dont-duplicate-code"></span>
 
-## Task 6 - Don't duplicate code [¶](#Task-6-Dont-duplicate-code)
+## Task 6 - Don't duplicate code [¶](#Task-6-Dont-duplicate-code-)
 
 -----
 
@@ -134,7 +134,7 @@ directory.
 
 <span id="Task-7-Check-your-results"></span>
 
-## Task 7 - Check your results [¶](#Task-7-Check-your-results)
+## Task 7 - Check your results [¶](#Task-7-Check-your-results-)
 
 -----
 
@@ -146,7 +146,7 @@ directory.
 
 <span id="Task-8-Remove-Global-Variables"></span>
 
-## Task 8 - Remove Global Variables [¶](#Task-8-Remove-Global-Variables)
+## Task 8 - Remove Global Variables [¶](#Task-8-Remove-Global-Variables-)
 
 -----
 
@@ -158,7 +158,7 @@ directory.
 
 <span id="Task-9-Create-tests-for-your-new-software"></span>
 
-## Task 9 - Create tests for your new software [¶](#Task-9-Create-tests-for-your-new-software)
+## Task 9 - Create tests for your new software [¶](#Task-9-Create-tests-for-your-new-software-)
 
 -----
 
@@ -189,7 +189,7 @@ directory.
 
 <span id="Task-10-Check-code-coverage"></span>
 
-## Task 10 - Check code coverage [¶](#Task-10-Check-code-coverage)
+## Task 10 - Check code coverage [¶](#Task-10-Check-code-coverage-)
 
 -----
 

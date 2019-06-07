@@ -10,7 +10,7 @@
 
 <span id="LRS"></span>
 
-# LRS [¶](#LRS)
+# LRS [¶](#LRS-)
 
 -----
 
