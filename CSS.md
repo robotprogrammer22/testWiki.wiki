@@ -29,7 +29,7 @@ science instrument name below.
       - [Science Goals of the Mission](#Science-Goals-of-the-Mission-)
       - [Science Instruments](#Science-Instruments-)
       - [References & Related
-        Resources](#References-amp-Related-Resources-)
+        Resources](#References--Related-Resources)
           - [Cassini Mission and
             Instrument](#Cassini-Mission-and-Instrument-)
           - [Imaging Science Subsystem
@@ -117,7 +117,7 @@ Jet Propulsion Laboratory. Cassini's principal objectives are:
 
 <span id="References-amp-Related-Resources"></span>
 
-## References & Related Resources [¶](#References-amp-Related-Resources-)
+## References & Related Resources [¶](#References--Related-Resources)
 
 -----
 
