@@ -147,8 +147,8 @@ Notes
     Demos](https://robotprogrammer22.github.io/testWiki/Example_ISIS_Demos.html)
 	
 ## Workshops [¶](#Workshops-)
-  - [ISIS Training 2016] (ISIS_Training_2016)
-  - [Planetary Data Workshop June 2012] (Planetary_Data_Workshop_June_2012)
+  - [ISIS Training 2016](ISIS_Training_2016)
+  - [Planetary Data Workshop June 2012](Planetary_Data_Workshop_June_2012)
 
 </div>
 
