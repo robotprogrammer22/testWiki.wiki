@@ -23,6 +23,7 @@
         Processing](#Mission-Specific-ISIS3-Processing-)
       - [Programming in ISIS3](#Programming-in-ISIS3-)
       - [Demonstration Material](#Demonstration-Material-)
+	  - [Workshops](#Workshops-)
 
 <span id="Welcome-to-the-ISIS-Training-Workshop"></span>
 
@@ -144,6 +145,10 @@ Notes
   - [Demonstrations of ISIS3 Interactive Tools](ISIS_Demo)
   - [Example ISIS
     Demos](https://robotprogrammer22.github.io/testWiki/Example_ISIS_Demos.html)
+	
+## Workshops [¶](#Workshops-)
+  - [ISIS Training 2016] (ISIS_Training_2016)
+  - [Planetary Data Workshop June 2012] (Planetary_Data_Workshop_June_2012)
 
 </div>
 
