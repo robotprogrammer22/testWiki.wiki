@@ -160,7 +160,7 @@ VM:
 
 ## Downloads [¶](#Downloads-)
 
-Please see read the installation guides under [Resources](#Resources) on
+Please see read the installation guides under [Resources](#Resources-) on
 -this page before downloading.
 
 The workshop VM and lesson materials are downloadable through the
