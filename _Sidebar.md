@@ -48,3 +48,7 @@
 ### Demonstration Material
 * [Demonstrations of ISIS3 Interactive Tools](https://github.com/robotprogrammer22/testWiki/wiki/ISIS_Demo)
 * [Example ISIS Demos](https://robotprogrammer22.github.io/testWiki/Example_ISIS_Demos.html)
+
+### Workshops
+* [ISIS Training 2016](ISIS_Training_2016)
+* [Planetary Data Workshop June 2012](https://github.com/robotprogrammer22/testWiki/wiki/Planetary_Data_Workshop_June_2012)
